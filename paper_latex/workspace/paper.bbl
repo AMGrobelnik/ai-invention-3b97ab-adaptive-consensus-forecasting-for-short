@@ -1,0 +1,91 @@
+\begin{thebibliography}{12}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Akaike(1974)]{Akaike1974}
+Hirotugu Akaike.
+\newblock A new look at the statistical model identification.
+\newblock In \emph{Second International Symposium on Information Theory}, pages
+  267--271. IEEE, 1974.
+
+\bibitem[Anish et~al.(2016)Anish, Majhi, and Majhi]{Anish2016}
+C.~Anish, B.~Majhi, and R.~Majhi.
+\newblock Development and evaluation of novel forecasting adaptive ensemble
+  model.
+\newblock \emph{The Journal of Finance and Data Science}, 2:\penalty0 188--201,
+  2016.
+\newblock \doi{10.1016/J.JFDS.2016.12.002}.
+
+\bibitem[Bajaj and Nguyen(2024)]{Bajaj2024}
+C.~Bajaj and Minh Nguyen.
+\newblock Motion code: Robust time series classification and forecasting via
+  sparse variational multi-stochastic processes learning.
+\newblock 2024.
+
+\bibitem[Bates and Granger(1969)]{Bates1969}
+J.~M. Bates and C.~Granger.
+\newblock The combination of forecasts.
+\newblock \emph{Journal of the Operational Research Society}, 20:\penalty0
+  451--468, 1969.
+\newblock \doi{10.1057/jors.1969.103}.
+
+\bibitem[Bertsimas and Boussioux(2023)]{Bertsimas2023}
+D.~Bertsimas and L.~Boussioux.
+\newblock Ensemble modeling for time series forecasting: an adaptive robust
+  optimization approach.
+\newblock \emph{ArXiv}, abs/2304.04308, 2023.
+\newblock \doi{10.48550/arXiv.2304.04308}.
+
+\bibitem[Chen et~al.(2023)Chen, Ji, Xu, and Zhao]{Chen2023}
+Huaben Chen, Wenkang Ji, Lufeng Xu, and Shiyu Zhao.
+\newblock Multi-agent consensus seeking via large language models.
+\newblock \emph{ArXiv}, abs/2310.20151, 2023.
+\newblock \doi{10.48550/arXiv.2310.20151}.
+
+\bibitem[Lawrence and Reeves(1981)]{Lawrence1981}
+K.~Lawrence and G.~Reeves.
+\newblock Consensus time series forecasting.
+\newblock pages 199--204, 1981.
+\newblock \doi{10.1007/978-3-642-45527-8_18}.
+
+\bibitem[Makridakis et~al.(2020)Makridakis, Spiliotis, and
+  Assimakopoulos]{Makridakis2020}
+S.~Makridakis, Evangelos Spiliotis, and V.~Assimakopoulos.
+\newblock The m4 competition: 100,000 time series and 61 forecasting methods.
+\newblock \emph{International Journal of Forecasting}, 36:\penalty0 54--74,
+  2020.
+\newblock \doi{10.1016/J.IJFORECAST.2019.04.014}.
+
+\bibitem[McAndrew and Reich(2019)]{McAndrew2019}
+T.~McAndrew and N.~Reich.
+\newblock Adaptively stacking ensembles for influenza forecasting.
+\newblock In \emph{Statistics in Medicine}, volume~40, pages 6931 -- 6952,
+  2019.
+\newblock \doi{10.1002/sim.9219}.
+
+\bibitem[Mortezanejad and Wang(2025)]{Mortezanejad2025}
+Seyedeh Azadeh~Fallah Mortezanejad and Ruochen Wang.
+\newblock Addressing challenges in time series forecasting: a comprehensive
+  comparison of machine learning techniques.
+\newblock volume~10, pages 184 -- 231, 2025.
+\newblock \doi{10.1080/24754269.2026.2633813}.
+
+\bibitem[Paule and Mandel(1982)]{Paule1982}
+R.~Paule and J.~Mandel.
+\newblock Consensus values and weighting factors.
+\newblock In \emph{Journal of research of the National Bureau of Standards},
+  volume 87 5, pages 377--385, 1982.
+\newblock \doi{10.6028/JRES.087.022}.
+
+\bibitem[Sun et~al.(2025)Sun, Qu, Zhang, and Li]{Sun2025}
+Yinuo Sun, Zhaoen Qu, Tingwei Zhang, and Xiangyu Li.
+\newblock Adaptive ensemble learning for financial time-series forecasting: A
+  hypernetwork-enhanced reservoir computing framework with multi-scale temporal
+  modeling.
+\newblock In \emph{Axioms}, volume~14, page 597, 2025.
+\newblock \doi{10.3390/axioms14080597}.
+
+\end{thebibliography}
