@@ -1,0 +1,89 @@
+{
+  "datasets": [
+    {
+      "dataset": "synthetic_linear_timeseries",
+      "examples": [
+        {
+          "input": "[6.868427734217816, 10.273909903728336, 9.357341702727005]",
+          "output": "9.527592936206085",
+          "metadata_time_index": 3,
+          "metadata_series_length": 152,
+          "metadata_trend_slope": 0.8168886881742096,
+          "metadata_noise_std_dev": 0.7751521847992457
+        },
+        {
+          "input": "[10.273909903728336, 9.357341702727005, 9.527592936206085]",
+          "output": "10.3782765189111",
+          "metadata_time_index": 4,
+          "metadata_series_length": 152,
+          "metadata_trend_slope": 0.8168886881742096,
+          "metadata_noise_std_dev": 0.7751521847992457
+        },
+        {
+          "input": "[9.357341702727005, 9.527592936206085, 10.3782765189111]",
+          "output": "11.561844642411671",
+          "metadata_time_index": 5,
+          "metadata_series_length": 152,
+          "metadata_trend_slope": 0.8168886881742096,
+          "metadata_noise_std_dev": 0.7751521847992457
+        },
+        {
+          "input": "[9.527592936206085, 10.3782765189111, 11.561844642411671]",
+          "output": "12.324139117281097",
+          "metadata_time_index": 6,
+          "metadata_series_length": 152,
+          "metadata_trend_slope": 0.8168886881742096,
+          "metadata_noise_std_dev": 0.7751521847992457
+        },
+        {
+          "input": "[10.3782765189111, 11.561844642411671, 12.324139117281097]",
+          "output": "13.642383538713881",
+          "metadata_time_index": 7,
+          "metadata_series_length": 152,
+          "metadata_trend_slope": 0.8168886881742096,
+          "metadata_noise_std_dev": 0.7751521847992457
+        },
+        {
+          "input": "[11.561844642411671, 12.324139117281097, 13.642383538713881]",
+          "output": "14.512703791944833",
+          "metadata_time_index": 8,
+          "metadata_series_length": 152,
+          "metadata_trend_slope": 0.8168886881742096,
+          "metadata_noise_std_dev": 0.7751521847992457
+        },
+        {
+          "input": "[12.324139117281097, 13.642383538713881, 14.512703791944833]",
+          "output": "15.240371977848183",
+          "metadata_time_index": 9,
+          "metadata_series_length": 152,
+          "metadata_trend_slope": 0.8168886881742096,
+          "metadata_noise_std_dev": 0.7751521847992457
+        },
+        {
+          "input": "[13.642383538713881, 14.512703791944833, 15.240371977848183]",
+          "output": "17.099362479458616",
+          "metadata_time_index": 10,
+          "metadata_series_length": 152,
+          "metadata_trend_slope": 0.8168886881742096,
+          "metadata_noise_std_dev": 0.7751521847992457
+        },
+        {
+          "input": "[14.512703791944833, 15.240371977848183, 17.099362479458616]",
+          "output": "17.975423841573754",
+          "metadata_time_index": 11,
+          "metadata_series_length": 152,
+          "metadata_trend_slope": 0.8168886881742096,
+          "metadata_noise_std_dev": 0.7751521847992457
+        },
+        {
+          "input": "[15.240371977848183, 17.099362479458616, 17.975423841573754]",
+          "output": "15.708896059320987",
+          "metadata_time_index": 12,
+          "metadata_series_length": 152,
+          "metadata_trend_slope": 0.8168886881742096,
+          "metadata_noise_std_dev": 0.7751521847992457
+        }
+      ]
+    }
+  ]
+}

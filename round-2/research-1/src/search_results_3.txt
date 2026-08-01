@@ -1,0 +1,41 @@
+Search: small window moving average advantages disadvantages
+Found: 10 results
+
+1. Advantages and Disadvantages of the Simple Moving Average (SMA)?
+   https://www.investopedia.com/ask/answers/013015/what-are-main-advantages-and-disadvantages-using-simple-moving-average-sma.asp
+   An advantage of the SMA is that is smooth, but a disadvantage is that it might not accurately reflect the most recent trends....
+
+2. The Hidden Choice Behind Every Moving Average | by Lee Vaughan
+   https://medium.com/data-science-collective/the-hidden-choice-behind-every-moving-average-bfb2d34f2a8e
+   Drawbacks: Produces gaps at both edges of the dataset (no values are computed until the window is fully populated). It can be harder for non‐ ......
+
+3. How to use moving averages in your trading to find better entries and exits
+   https://www.oanda.com/us-en/skills-and-insights/education/technical-analysis/indicators-and-oscillators/how-to-use-moving-averages/
+   Disadvantages · Lagging nature: A criticism shared with many technical indicators, moving averages can be considered a lagging indicator, using ......
+
+4. Pros & Cons of using Simple Moving Averages
+   https://sg.finance.yahoo.com/news/pros-cons-using-simple-moving-024100644.html
+   there are hidden risks in simple moving averages. Moving averages can also serve as the support or resistance levels. Since moving averages can ......
+
+5. Do Moving Averages Really Work for Trading? - What They Tell Us, ...
+   https://tradethatswing.com/do-moving-averages-really-work-how-they-work-strategies-and-pros-and-cons/?srsltid=AfmBOorzEc5A_l8pyse9s8X41x2EA1Ltphh5gAjHjvGI8xBAMvNmyBl2
+   It tends to be “smoother” with fewer ups and downs. the shorter-term average stays closer to the price....
+
+6. What is The Simple Moving Average (SMA) and How Does It Work?
+   https://www.earn2trade.com/blog/simple-moving-average-sma/
+   Advantages Disadvantages Flatten short-term volatility to create a clearer short-term picture The shorter the term, the greater the chance of a ......
+
+7. Simple Moving Average (SMA) | Meaning, Application, Strategies
+   https://www.financestrategists.com/wealth-management/fundamental-vs-technical-analysis/simple-moving-average-sma/
+   Advantages and Disadvantages of Simple Moving Averages. Benefits in Financial Analysis. Simplicity and Easy Calculation. One of the most notable ......
+
+8. Moving average filters: the good and the bad
+   https://www.makerluis.com/moving_average_filters/
+   Moving averages are the go-to data smoothing trick for many people in Engineering and Data Analytics. However, they aren't always the best choice....
+
+9. What are the benefits and drawbacks of using a moving average or trend line to indicate ...
+   https://www.quora.com/What-are-the-benefits-and-drawbacks-of-using-a-moving-average-or-trend-line-to-indicate-market-direction
+
+10. What are the advantages and disadvantages of the simple moving average (SMA)?
+   https://www.quora.com/What-are-the-advantages-and-disadvantages-of-the-simple-moving-average-SMA
+

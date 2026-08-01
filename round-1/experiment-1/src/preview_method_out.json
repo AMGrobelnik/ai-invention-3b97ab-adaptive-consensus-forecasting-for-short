@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "description": "Evaluation of Simple Forecasting Agents on Synthetic Time Series dataset groups",
+    "model_baselines": [
+      "last_value_forecast",
+      "moving_average_3pt"
+    ]
+  },
+  "datasets": [
+    {
+      "dataset": "random_walk",
+      "examples": [
+        {
+          "input": "[0.2974, -0.7523, -1.1896, -1.8077, -0.8163, -1.2935, -0.7178, 1.6049, 3.0641, 2.5566, 2.1563, 2.6824, 0.7543, -0.2418, 0.3277, 0.1841, 2.4201, 1.7055, 0.4959, -0.532, -0.5158, -0.7016, 1.8755, 1.4143...",
+          "output": "5.5525",
+          "predict_last_value": "7.6976",
+          "predict_moving_average_3pt": "7.3151",
+          "metadata_series_id": 1,
+          "metadata_length": 102,
+          "metadata_noise_std": 1.155,
+          "metadata_lv_rmse": 1.1324,
+          "metadata_ma3_rmse": 1.3699
+        },
+        {
+          "input": "[-0.9591, 0.7229, 2.3152, 0.2645, -1.6115, -3.803, -1.4279, -1.316, -1.3828, -0.673, -1.9041, -2.1345, -3.6466, -2.873, -4.089, -3.6279, -2.2727, -2.4224, -1.3673, -2.9132, -4.4345, -4.1535, -4.4256, ...",
+          "output": "-3.9792",
+          "predict_last_value": "-5.6508",
+          "predict_moving_average_3pt": "-5.1817",
+          "metadata_series_id": 2,
+          "metadata_length": 69,
+          "metadata_noise_std": 1.278,
+          "metadata_lv_rmse": 1.2856,
+          "metadata_ma3_rmse": 1.7182
+        },
+        {
+          "input": "[0.0324, 0.3519, -0.1331, -0.3839, -1.9446, -5.132, -4.7764, -5.8483, -5.3646, -4.2169, -4.2362, -3.9175, -5.7258, -4.7416, -6.8904, -7.498, -8.7359, -8.705, -8.8541, -10.7527, -11.4976, -13.2084, -13...",
+          "output": "-7.8276",
+          "predict_last_value": "-6.6219",
+          "predict_moving_average_3pt": "-5.5747",
+          "metadata_series_id": 3,
+          "metadata_length": 200,
+          "metadata_noise_std": 1.227,
+          "metadata_lv_rmse": 1.2028,
+          "metadata_ma3_rmse": 1.4566
+        }
+      ]
+    },
+    {
+      "dataset": "random_walk_drift",
+      "examples": [
+        {
+          "input": "[-0.0665, -0.427, -0.5044, -0.406, -0.6794, -0.452, -0.5643, -0.7888, -0.8034, -0.4258, -0.2881, -0.4569, -0.5126, -0.1946, -0.3825, -0.0663, -0.0701, -0.133, 0.3011, 0.8631, 0.8294, 1.0101, 0.7567, 0...",
+          "output": "17.0755",
+          "predict_last_value": "17.1105",
+          "predict_moving_average_3pt": "16.9364",
+          "metadata_series_id": 16,
+          "metadata_length": 141,
+          "metadata_noise_std": 0.219,
+          "metadata_lv_rmse": 0.2539,
+          "metadata_ma3_rmse": 0.3726
+        },
+        {
+          "input": "[-1.9767, -1.176, -0.553, -2.4453, -1.5586, -2.9416, -4.3781, -2.0732, -3.3695, -5.9998, -6.5374, -6.9013, -6.8831, -7.9805, -8.306, -8.974, -9.4839, -8.2744, -8.0142, -8.0035, -8.606, -7.1918, -9.000...",
+          "output": "19.2035",
+          "predict_last_value": "17.2802",
+          "predict_moving_average_3pt": "17.2376",
+          "metadata_series_id": 17,
+          "metadata_length": 169,
+          "metadata_noise_std": 1.244,
+          "metadata_lv_rmse": 1.3064,
+          "metadata_ma3_rmse": 1.6032
+        },
+        {
+          "input": "[-1.1139, -1.786, -0.1531, -1.6884, -4.2028, -2.382, -1.3103, -0.7111, -0.6098, -1.965, -3.1073, -3.9559, -0.8517, -0.7056, -1.494, -1.1067, 0.53, 0.9989, 1.8375, 2.0134, 2.4625, -0.3492, -0.287, -0.5...",
+          "output": "27.8438",
+          "predict_last_value": "25.79",
+          "predict_moving_average_3pt": "25.1884",
+          "metadata_series_id": 18,
+          "metadata_length": 142,
+          "metadata_noise_std": 1.317,
+          "metadata_lv_rmse": 1.4633,
+          "metadata_ma3_rmse": 1.9236
+        }
+      ]
+    },
+    {
+      "dataset": "linear_trend",
+      "examples": [
+        {
+          "input": "[3.409, 0.8551, -1.1817, 0.7688, 1.4905, -0.7949, 0.3378, 2.6873, 3.5342, -0.3177, 2.2231, 1.6945, 2.4678, 0.8215, 3.0966, 2.0758, 2.7143, 2.1671, 2.9351, 3.0405, 2.474, 2.3671, 4.1569, 4.9695, 3.9904...",
+          "output": "16.7974",
+          "predict_last_value": "16.8212",
+          "predict_moving_average_3pt": "16.1289",
+          "metadata_series_id": 31,
+          "metadata_length": 115,
+          "metadata_noise_std": 1.239,
+          "metadata_lv_rmse": 1.8264,
+          "metadata_ma3_rmse": 1.4458
+        },
+        {
+          "input": "[2.4989, 3.2703, 2.875, 1.4462, 2.4626, 2.4259, 0.5292, 1.0488, 0.4041, 1.0906, -0.3882, -0.3028, 0.3928, -1.3059, -1.3011, -2.0337, -1.4133, -1.7509, -3.4124, -4.231, -3.445, -4.36, -4.5518, -3.7751,...",
+          "output": "-21.0707",
+          "predict_last_value": "-22.3112",
+          "predict_moving_average_3pt": "-21.9979",
+          "metadata_series_id": 32,
+          "metadata_length": 77,
+          "metadata_noise_std": 0.848,
+          "metadata_lv_rmse": 1.2064,
+          "metadata_ma3_rmse": 1.2008
+        },
+        {
+          "input": "[-3.7049, -1.6926, -3.6025, -5.7172, -3.2472, -4.233, -2.1331, -2.3111, -3.5214, -3.0408, -4.6689, -4.6988, -2.7346, -4.5377, -4.3382, -4.5203, -2.2855, -1.8124, -2.2601, -4.5011, -2.2406, -1.3325, -3...",
+          "output": "0.3533",
+          "predict_last_value": "-1.0859",
+          "predict_moving_average_3pt": "-0.4735",
+          "metadata_series_id": 33,
+          "metadata_length": 79,
+          "metadata_noise_std": 1.332,
+          "metadata_lv_rmse": 1.8693,
+          "metadata_ma3_rmse": 1.748
+        }
+      ]
+    }
+  ]
+}

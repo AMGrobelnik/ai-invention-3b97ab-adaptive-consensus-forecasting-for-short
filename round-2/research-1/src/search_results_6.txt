@@ -1,0 +1,39 @@
+Search: real-world datasets short noisy time series
+Found: 9 results
+
+1. Benchmarking M-LTSF: Frequency and Noise-Based Evaluation of ...
+   https://arxiv.org/html/2510.04900v1
+   These configurable components aim to model real-world multivariate time series data without the ambiguity of unknown noise....
+
+2. Winning with Simple, not even Linear Time-Series Models
+   https://sarem-seitz.com/posts/winning-with-simple-not-even-linear-time-series-models.html
+   Due to their simplicity, noise models cand be useful for very small datasets. Consider this: If big, complex models require large datasets to ......
+
+3. How to handle noisy data in timeseries analysis : r/rstats
+   https://www.reddit.com/r/rstats/comments/1nk3cs0/how_to_handle_noisy_data_in_timeseries_analysis/
+   For certain product I am observing patterns that follows stationarity principal, but other are straight up random noise. How do I process these ......
+
+4. Evaluating Time Series Models for Real-World Forecasting: A Practical ...
+   https://medium.com/@karanbhutani477/evaluating-time-series-models-for-real-world-forecasting-a-practical-comparison-5c9622618715
+   In this article, we'll compare six popular time series models on a real-world dataset, highlighting their performance, speed, and practicality....
+
+5. Simple Synthetic Time Series Data
+   https://ydata.ai/resources/simple-synthetic-time-series-data.html
+   Often, real world data has noise and errors that are correlated with other variables in the model and which grow as the output of the model ......
+
+6. A novel unsupervised framework for time series data anomaly detection ...
+   https://www.sciencedirect.com/science/article/pii/S0950705123007529
+   by T Lei · 2023 · Cited by 46 — We conducted validation experiments on four datasets, including three real-world datasets, the KPI, PEMS and RealTweets datasets, and one synthetic dataset....
+
+7. Top 6 Sources of Free Real-Life Time Series Data
+   https://www.datasciencewithmarco.com/blog/top-6-sources-of-free-real-life-time-series-data
+   Here, we list the top 6 sources of openly available time series data, so that you can practice forecasting, classifying, or detecting anomalies....
+
+8. Forecasting A Noisy Time Series - Cross Validated
+   https://stats.stackexchange.com/questions/312325/forecasting-a-noisy-time-series
+   I have daily time series data of the number of views that a YouTube channel has, alongside daily data on the views that the videos in that channel receive. ......
+
+9. What are some good datasets of biological time series?
+   https://www.quora.com/What-are-some-good-datasets-of-biological-time-series
+   What are some good datasets of biological time series?...
+

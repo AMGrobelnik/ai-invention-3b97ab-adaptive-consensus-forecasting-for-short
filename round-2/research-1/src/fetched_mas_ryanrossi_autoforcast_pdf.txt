@@ -1,0 +1,239 @@
+URL: https://ryanrossi.com/pubs/AutoForecast-CIKM22.pdf
+Type: PDF
+Length: 64546 chars (truncated)
+
+--- Content ---
+
+AutoForecast: Automatic Time-Series Forecasting Model Selection
+Mustafa Abdallah
+mabdall@iu.edu
+Indiana University-Purdue University
+Indianapolis
+Indianapolis, IN, USA
+Ryan Rossi
+ryrossi@adobe.com
+Adobe Systems
+San Jose, CA, USA
+Kanak Mahadik
+mahadik@adobe.com
+Adobe Systems
+San Jose, CA, USA
+Sungchul Kim
+sukim@adobe.com
+Adobe Systems
+San Jose, CA, USA
+Handong Zhao
+hazhao@adobe.com
+Adobe Systems
+San Jose, CA, USA
+Saurabh Bagchi
+sbagchi@purdue.edu
+Purdue University
+West Lafayette, IN, USA
+ABSTRACT
+In this work, we develop techniques for fast automatic selection
+of the best forecasting model for a new unseen time-series dataset,
+without having to first train (or evaluate) all the models on the new
+time-series data to select the best one. In particular, we develop
+a forecasting meta-learning approach called AutoForecast that
+allows for the quick inference of the best time-series forecasting
+model for an unseen dataset. Our approach learns both forecasting
+models performances over time horizon of same dataset and task
+similarity across different datasets. The experiments demonstrate
+the effectiveness of the approach over state-of-the-art (SOTA) single
+and ensemble methods and several SOTA meta-learners (adapted
+to our problem) in terms of selecting better forecasting models (i.e.,
+2X gain) for unseen tasks for univariate and multivariate testbeds.
+CCS CONCEPTS
+• Computing methodologies →Machine learning; Feature
+selection;
+KEYWORDS
+Time-series forecasting, Model selection, AutoML, Meta-learning
+ACM Reference Format:
+Mustafa Abdallah, Ryan Rossi, Kanak Mahadik, Sungchul Kim, Handong
+Zhao, and Saurabh Bagchi. 2022. AutoForecast: Automatic Time-Series
+Forecasting Model Selection. In Proceedings of the 31st ACM International
+Conference on Information and Knowledge Management (CIKM ’22), October
+17–21, 2022, Atlanta, GA, USA. ACM, New York, NY, USA, 10 pages. https:
+//doi.org/10.1145/3511808.3557241
+1
+INTRODUCTION
+Accurate time-series forecasting at scale is critical for a wide
+range of industrial domains such as cloud computing [37], supply
+chain [1], energy [11], and finance [33]. Most of the current
+Permission to make digital or hard copies of all or part of this work for personal or
+classroom use is granted without fee provided that copies are not made or distributed
+for profit or commercial advantage and that copies bear this notice and the full citation
+on the first page. Copyrights for components of this work owned by others than ACM
+must be honored. Abstracting with credit is permitted. To copy otherwise, or republish,
+to post on servers or to redistribute to lists, requires prior specific permission and/or a
+fee. Request permissions from permissions@acm.org.
+CIKM ’22, October 17–21, 2022, Atlanta, GA, USA
+© 2022 Association for Computing Machinery.
+ACM ISBN 978-1-4503-9236-5/22/10...$15.00
+https://doi.org/10.1145/3511808.3557241
+time-series forecasting solutions are built by experts and require
+significant manual effort in model construction, feature engineering,
+and hyper-parameter tuning [6]. Hence, they do not scale to
+generate high-quality forecasts for a wide variety of applications.
+Moreover, there is no learning scheme that is uniformly better than
+all other learning schemes for all problem instances. For example,
+from our experiments (see Figure 2), we find empirically that no
+single forecasting model triumphs in more than 0.7% of the datasets
+in our two training testbeds comprising 625 time series (details
+in Section 6), i.e., there is no unique single model that works well
+on all datasets. A naïve approach would be, given a new dataset,
+we evaluate the performance of thousands of available models on
+the dataset to select the best forecasting model for the problem at
+hand. However, this approach is practically infeasible due to the
+untenable time burden for every new problem.
+In this work, we formulate the problem of automatic and
+fast selection of the best time-series forecasting model as a
+meta-learning problem. Our solution avoids the infeasible burden
+of first training each of the models and then evaluating each one
+to select the best model for a new unseen time-series dataset,
+or even a new time window within a non-stationary dataset. A
+practically important desideratum for any solution to this problem
+is that once the meta-learner L is trained in an offline manner
+using a large corpus of time-series data, then we can use it to
+quickly infer the best forecasting model. The quick inference
+requirement of this new problem, makes it challenging to solve,
+yet practically important. Our meta-learner L is trained on the
+models’ performances on historical datasets and the time-series
+meta-features of these datasets.
+We emphasize that our time-series forecasting model selection
+meta-learning problem has several unique characteristics and
+challenges compared to previous related meta-learning problems,
+e.g., [16, 40, 54]. First, existing time-series forecasting models
+have different designs and different assumptions around the
+characteristics
+of
+time-series
+(e.g.,
+probabilistic,
+seasonal,
+traditional, etc.). Therefore, different models perform differently
+depending on the characteristics that each dataset exhibits. Thus,
+capturing the similarity among different datasets needs careful
+selection of representative time-series meta-features. Second,
+the new meta-learning approach should capture the temporal
+variations of the models’ performances over different time
+windows of the dataset. This is borne out of our observation that
+
+CIKM ’22, October 17–21, 2022, Atlanta, GA, USA
+Mustafa Abdallah et al.
+the best time-series forecasting model for time window 𝑤𝑡is not
+necessarily the best model for a subsequent time window 𝑤𝑡+𝑘(see
+Figure 3 in Section5.3). Third, the number of available time-series
+forecasting models is large (in thousands) and thus training each
+forecasting model and then evaluating the suitability of each in
+inference leads to an unacceptable time burden for most real-world
+scenarios. These challenges motivate the need for our approach.
+Our solution. To solve the problem of automatic time-series
+forecasting model selection, we propose a temporal meta-learning
+approach, called AutoForecast that selects the best time-series
+forecasting model without a heavy evaluation burden. The
+schematic of AutoForecast with the main components and
+their interactions is shown in Figure 1. There are two key
+intuitions behind our approach. First, we learn the similarity across
+datasets through meta-features that capture key characteristics
+of the datasets and then developing our “general meta-learner”
+that learns to predict the performance of a model for a time
+window within a dataset. Second, we learn a model’s performance
+evolution over successive time windows for the same dataset via
+our “temporal meta-learner”. We train our meta-learner using
+a large model space which has over 320 forecasting models
+(Section 5.1). We also generate more than 800 meta-features that
+represent five different types of meta-features (simple, statistical,
+information theoretic, spectral-based, and landmarker), which
+reflect various characteristics of the time-series datasets (Section 3).
+We also consider diverse datasets so our meta-learning model
+becomes generalizable to new time series datasets (Section 5.1).
+To stimulate reproducible research on this topic, we publicly
+release the corpus of datasets, along with their meta-features and
+the performances across hundreds of models, plus our source
+codes for training and evaluation1. Given a new (unseen) dataset,
+AutoForecast automatically determines, using the meta-features
+and the meta-learners, the best forecasting model among a large
+space of models, without the need to train and evaluate any of the
+different forecasting models on this new dataset.
+The experiments demonstrate the effectiveness of our proposed
+approach where we validate our meta-learning approach on
+both univariate and multivariate testbeds. In particular, we
+show the superiority of our approach over the state-of-the-art
+(SOTA) time series forecasting models [27, 30, 41, 48, 52]
+(including DeepAR [41], DeepFactors [52], and Prophet [48])
+and different meta-learning approaches [20, 32, 56] (including
+simple and optimization-based meta-learners). Across all datasets,
+AutoForecast is at least 2× better in selecting the best forecasting
+model, compared to the closest baseline. Moreover, AutoForecast
+yields a significant reduction in inference time over the naïve
+approach — AutoForecast has a 42× median inference time
+reduction averaged across all datasets.
+Summary of Main Contributions. The key contributions of this
+work are as follows:
+(1) Problem Formulation: We formulate time-series forecasting
+model selection in a novel light, as a meta-learning problem.
+1The URL for our database and source codes is:
+https://drive.google.com/drive/folders/1K1w1Ida5Cr15b5Fhidax-i-fNpWZjvet.
+The Adobe traces are available from:
+https://github.com/adobe-research/AutoForecast_ResourceUsageData.
+Performance Tensor
+𝑷= 𝑃!, 𝑃", … , 𝑃#
+(𝑇×𝑛×𝑚)
+Training Datasets
+𝒟$%&'( = 𝐷!, 𝐷", … , 𝐷(
+Model Space
+𝓜
+𝝍
+Meta-features  
+Extraction
+Time Windows
+𝓌
+Meta-features  
+Tensor
+(Offline) Meta-learner(s) Training
+𝑭
+(Online) Forecasting Model Selection
+Meta-features  
+Extraction
+𝝍
+Testing Dataset
+𝒟$)*$
+𝑭𝒕𝒆𝒔𝒕
+Time-series Meta-learner
+𝜽
+General Meta-learner
+𝝓
+𝑰
+Selected 
+Model 
+"𝒎
+Loss Function 
+(𝑴𝑺𝑬, 𝑴𝑨𝑷𝑬,
+𝐬𝑴𝑨𝑷𝑬)
+General Meta-learner
+𝚽
+(Multi-Output Regression) 
+Feature-
+Embedding
+(PCA)
+𝝓
+𝜽
+Model  
+Inference
+Feature-
+Embedding
+(PCA)
+Time-series Meta-learner
+𝚯
+(Time-series Regression)
+Meta-learner (𝑳)
+𝑳
+Figure 1: An overview of AutoForecast; components that
+transfer from offline to online (model selection) phase are
+shown in blue. Given the two main inputs, the performance
+tensor P and the meta-features tensor F, the meta-learner L
+learns two main components: general meta-learner (Φ) and
+time-series meta-learner (Θ). These are then used online to
+quickly pred

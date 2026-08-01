@@ -1,0 +1,238 @@
+URL: https://impactfactor.org/PDF/IJDDT/16/IJDDT,Vol16,Issue18s,Article85.pdf
+Type: PDF
+Length: 18590 chars (truncated)
+
+--- Content ---
+
+RESEARCH PAPER 
+IJDDT, Volume 16 Issue 18s, 2026 
+Page 774 
+ 
+A Multi-Agent Prediction Framework for Weekly 
+Pharmaceutical Demand Forecasting 
+ 
+Sailaja Sankar Kanungo1*, Soumya Samarpita2, Ratikanta Biswal3 
+1Assistant Professor, Department of Information Technology Management, Ravenshaw University, Cuttack, 
+India-753003. AND PhD Scholar, Faculty of Engineering & Technology, Sri Sri University, Cuttack, India-
+754006. Email: sailajasankar@ravenshawuniversity.ac.in 
+2Assistant Professor, Faculty of Engineering and Technology, Sri Sri University, Cuttack, India-754006 
+3Assistant Professor, Information Technology Management Department, Ravenshaw University, Cuttack, India-
+753003 
+Abstract 
+Demand forecasting in business is no doubt an essential factor for inventory optimization and other planning. It 
+is clear that there is no exception for business of pharmaceutical products in this regard to have an optimized plan 
+for delivery of drugs to maintain the supply chain. This study proposes a multi-agent ensemble framework to 
+predict weekly demand for a specific medicine using historical sales data. This study proposes a multi-agent 
+forecasting framework comprising three agents- Prediction Agent, Session Agent and Trend Agent. Each agent is 
+designed to capture a temporal pattern according to its role. A Meta Agent is subsequently employed to ensemble 
+their outputs using performance-based weighting derived from validation errors specifically Mean Absolute Error 
+(MAE).The individual agents are trained on historical sales data and evaluated on separate test datasets. The Meta 
+Agent combines the predictions of these agents by assigning dynamic weights based on their iterative MAE 
+performance, enabling adaptive learning over time. The result of this study demonstrates that Meta Agent which 
+ensemble the prediction of individual agents, outperforms others with lowest Mean Absolute Error (MAE). This 
+study tries to show the importance of an ensemble model for improving predictive accuracy than relying on any 
+single agent. 
+Keywords: Multi-Agent Systems, Pharmaceutical Sales Forecasting, Machine Learning, Meta Agent, Mean 
+Absolute Error (MAE), Seasonal Patterns, Trend Analysis. 
+How to cite this article: Kanungo SS, Samarpita S, Biswal R. A Multi-Agent Prediction Framework for 
+Weekly Pharmaceutical Demand Forecasting. Int J Drug Deliv Technol. 2026;16(18s): 774-778. DOI: 
+10.25258/ijddt.16.18s.85 
+Introduction 
+Demand forecasting in pharmaceutical sales is a 
+critical as well as important assignment as it is 
+influenced by seasonality, trends and stochastic 
+fluctuations. Traditional single agent to predict the 
+sales often  fail to capture and relate these complex 
+dynamics. 
+Recent advancements[1] in demand forecasting are 
+increasingly utilizing  artificial intelligence and 
+machine learning to address these challenges. Different 
+studies in different industries have shown how 
+predictive accuracy improves with integration of 
+predictions of different agents specialized to predict by 
+considering a particular group of factors and different 
+agents using same or different predictive techniques as 
+per their requirements. Still such approaches are often 
+discussed from a broad implementation perspective 
+with limited focus on comparative evaluation of 
+individual model behaviors and ensemble effectiveness 
+in specific domains such as pharmaceuticals. 
+To address this limitation this study propose a multi-
+agent ensembling framework. Here each individual 
+agent specializes in a different aspect of the data: 
+• 
+Historical demand patterns  
+• 
+Seasonal (sessional) variations  
+• 
+Long term trends  
+These agents are then combined using a Meta Agent 
+and then the performances of different agents including 
+Meta Agent is compared to explore whether Meta agent 
+ensembling is appropriate for the pharmacy sector or 
+not. The study utilizes the “Pharma sales data” dataset 
+obtained from Kaggle[2] which contains weekly 
+pharmaceutical sales data across multiple product 
+categories. We have taken the case of anti-
+inflammatory and antirheumatic products, non-
+steroids, acetic acid derivatives and related substances 
+for this study. 
+Litereture Review 
+The researchers[3] have verified that XGBoost 
+outperform traditional methods like ARIMA in 
+pharmaceutical sales prediction. In contrast to previous 
+studies which were focussed on selecting the best 
+
+A Multi-Agent Prediction Framework for Weekly Pharmaceutical Demand Forecasting 
+ 
+IJDDT, Volume 16 Issue 18s, 2026 
+Page 775 
+ 
+individual model our research tries to study the 
+behaviour of a multi-agent framework potentially 
+overcoming the limitations of dependence on a single 
+model. Also the authors[3] have mentioned the 
+importance of seasonality as integral component in 
+pharmaceutical sales and mentioned that drug demands 
+oscillate with the seasons. With such motivation our 
+study created an independent agent in pharma sales 
+prediction as session agent. 
+ 
+The research[4] was on the effectiveness of integrating 
+ensemble forecasting with AI driven analytics for 
+prediction of large scale demand particularly in 
+complex manufacturing environments. This combine 
+statistical, machine learning and deep learning models 
+with explainable, role-specific understandings to 
+support decision making. Tjough the work is 
+commendable, existing studies tend to emphasize 
+architectural design and practical deployment with 
+comparatively limited focus on detailed comparative 
+evaluation of individual models or the behavior of 
+multi-agent systems under different conditions of data. 
+Our study provides comparison among predictive 
+agents and examines performance of multi-agent 
+model which offers a deeper insight into effectiveness 
+of forecasting along with model dynamics. 
+ 
+The study by the researchers[5] focuses on the 
+application of individual machine learning models such 
+as artificial neural networks, multiple regression and 
+random forest for demand prediction. Though the study 
+detects the most suitable standalone model which can 
+be treated as single agent, it does not explore the 
+potential of ensemble approaches that combine 
+multiple 
+predictive 
+agents.Furthermore, 
+existing 
+literature provides limited insights into whether meta 
+models outperform individual.  
+ 
+Though knowledge graph-based models attain high 
+accuracy by incorporating inter-drug relationships[6] 
+they rely on structured domain knowledge. In practice, 
+the structured domain knowledge may not always be 
+available. Our study explores multi-agent learning 
+approaches which can perform efficiently with limited 
+data without predefined relational structures.Our 
+current study demonstrates that effective demand 
+forecasting can be achieved without relying on 
+complex relational structures, offering a more practical 
+alternative for real world applications. 
+ 
+It has been observed in the study[7] that individual 
+models like LSTM perform nicely to capture temporal 
+dependencies. While other study[1] focussed on the 
+effectiveness of XGBoost for structured data. This 
+suggests that no single model developed previously to 
+dominate in all scenarios. 
+The study of seasonal and trend factors in drug sales 
+using SARIMA[8] establishes that pharmaceutical 
+sales data exhibit the importance of seasonal and trend 
+components. So incorporating these patterns will be 
+helpful to improve predictive accuracy to support 
+better inventory and demand planning. 
+While many predictive models centred on historical 
+sales 
+patterns, 
+external 
+seasonal 
+factors 
+like 
+environmental conditions also have the potential to 
+influence pharmaceutical product stability and supply. 
+The researchers[9] have shown that the role of seasonal 
+temperature and humidity variations can significantly 
+affect drug degradation. 
+Data Description 
+The dataset consists of weekly sales records with the 
+following fields for a particular drug: 
+• 
+Sales: Weekly demand of the medicine  
+• 
+Year: Calendar year  
+• 
+Week: Week number  
+Three datasets were used: 
+1. Training dataset :for training individual 
+agents  
+2. Test dataset : for evaluating individual 
+agents and training the Meta Agent  
+dynamically for final performance evaluation  
+Research Problem  
+Despite the availability of historical sales data, 
+accurately predicting pharmaceutical demand remains 
+challenging due to: 
+• 
+Seasonal fluctuations (e.g., disease 
+outbreaks)  
+• 
+Changing consumption trends  
+• 
+Variability across time periods  
+The key problem addressed is: 
+Can a multi-agent ensemble model improve 
+demand prediction accuracy compared to 
+individual specialized agents? 
+Objectives 
+1. To develop three independent predictive 
+agents based on different demand signals.  
+2. To evaluate the performance of each agent 
+using MAE and RMSE.  
+3. To design a Meta Agent that ensembles 
+predictions using error-based weighting.  
+To compare ensemble performance against individual 
+agents. 
+Methodology 
+Prediction Agent 
+
+A Multi-Agent Prediction Framework for Weekly Pharmaceutical Demand Forecasting 
+ 
+IJDDT, Volume 16 Issue 18s, 2026 
+Page 776 
+ 
+The Prediction Agent models demand based purely on 
+historical 
+sales 
+patterns. 
+It 
+uses 
+XGBoost 
+regressor[10,11] to get trained in the data to learn how 
+past demand influences future demand. 
+Session Agent 
+The Session Agent captures seasonality effects 
+recurring weekly or yearly demand patterns. It 
+leverages the “week” feature to identify cyclical trends. 
+It tries to study seasonal (weekly/periodic) effects. It 
+also uses XGBoost regressor[10,11] for it’s training in 
+this study. 
+Trend Agent 
+The Trend Agent focuses on long term progression in 
+demand over time. It models gradual increases or 
+decreases in sales in the sequential structure of the 
+dataset. LSTM[12] is used here. The choice of 
+LSTM[12] for learning and prediction by Trend agent 
+is due to LSTM’s memory cells and gating allow it to 
+retain information over ex

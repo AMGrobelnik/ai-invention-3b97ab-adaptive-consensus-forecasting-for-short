@@ -1,0 +1,200 @@
+URL: https://en.wikipedia.org/wiki/Moving_average
+Type: HTML
+Length: 85256 chars (truncated)
+
+--- Content ---
+
+Jump to content
+
+Main menu
+
+Main menu
+
+move to sidebar hide
+
+Navigation 
+
+  * [Main page](/wiki/Main_Page "Visit the main page \[z\]")
+  * [Contents](/wiki/Wikipedia:Contents "Guides to browsing Wikipedia")
+  * [Current events](/wiki/Portal:Current_events "Articles related to current events")
+  * [Random article](/wiki/Special:Random "Visit a randomly selected article \[x\]")
+  * [About Wikipedia](/wiki/Wikipedia:About "Learn about Wikipedia and how it works")
+  * [Contact us](//en.wikipedia.org/wiki/Wikipedia:Contact_us "How to contact Wikipedia")
+
+
+
+Contribute 
+
+  * [Help](/wiki/Help:Contents "Guidance on how to use and edit Wikipedia")
+  * [Learn to edit](/wiki/Help:Introduction "Learn how to edit Wikipedia")
+  * [Community portal](/wiki/Wikipedia:Community_portal "The hub for editors")
+  * [Recent changes](/wiki/Special:RecentChanges "A list of recent changes to Wikipedia \[r\]")
+  * [Upload file](/wiki/Wikipedia:File_upload_wizard "Add images or other media for use on Wikipedia")
+  * [Special pages](/wiki/Special:SpecialPages "A list of all special pages \[q\]")
+
+
+
+[ ](/wiki/Main_Page)
+
+[ Search ](/wiki/Special:Search "Search Wikipedia \[f\]")
+
+Search
+
+
+
+
+
+
+
+Appearance
+
+
+
+
+  * [Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
+  * [Create account](/w/index.php?title=Special:CreateAccount&returnto=Moving+average "You are encouraged to create an account and log in; however, it is not mandatory")
+  * [Log in](/w/index.php?title=Special:UserLogin&returnto=Moving+average "You're encouraged to log in; however, it's not mandatory. \[o\]")
+
+
+
+Personal tools
+
+  * [ Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
+  * [ Create account](/w/index.php?title=Special:CreateAccount&returnto=Moving+average "You are encouraged to create an account and log in; however, it is not mandatory")
+  * [ Log in](/w/index.php?title=Special:UserLogin&returnto=Moving+average "You're encouraged to log in; however, it's not mandatory. \[o\]")
+
+
+
+## Contents
+
+move to sidebar hide
+
+  * (Top)
+  * 1 History
+  * 2 Simple moving average
+  * 3 Continuous moving average
+  * 4 Cumulative average
+  * 5 Weighted moving average
+  * 6 Exponential moving average
+  * 7 Other weightings
+  * 8 Moving median
+  * 9 Moving average regression model
+  * 10 See also
+  * 11 References
+
+
+
+Toggle the table of contents
+
+# Moving average
+
+27 languages
+
+  * [Български](https://bg.wikipedia.org/wiki/%D0%9F%D1%8A%D0%BB%D0%B7%D1%8F%D1%89%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B0_%D1%81%D1%82%D0%BE%D0%B9%D0%BD%D0%BE%D1%81%D1%82 "Пълзяща средна стойност – Bulgarian")
+  * [Català](https://ca.wikipedia.org/wiki/Mitjana_m%C3%B2bil "Mitjana mòbil – Catalan")
+  * [Čeština](https://cs.wikipedia.org/wiki/Klouzav%C3%BD_pr%C5%AFm%C4%9Br "Klouzavý průměr – Czech")
+  * [Deutsch](https://de.wikipedia.org/wiki/Gleitender_Mittelwert "Gleitender Mittelwert – German")
+  * [Ελληνικά](https://el.wikipedia.org/wiki/%CE%9A%CE%B9%CE%BD%CE%B7%CF%84%CF%8C%CF%82_%CE%BC%CE%AD%CF%83%CE%BF%CF%82_%CF%8C%CF%81%CE%BF%CF%82 "Κινητός μέσος όρος – Greek")
+  * [Español](https://es.wikipedia.org/wiki/Media_m%C3%B3vil "Media móvil – Spanish")
+  * [Euskara](https://eu.wikipedia.org/wiki/Batezbesteko_higikor "Batezbesteko higikor – Basque")
+  * [فارسی](https://fa.wikipedia.org/wiki/%D9%85%DB%8C%D8%A7%D9%86%DA%AF%DB%8C%D9%86_%D9%85%D8%AA%D8%AD%D8%B1%DA%A9 "میانگین متحرک – Persian")
+  * [Suomi](https://fi.wikipedia.org/wiki/Liukuva_keskiarvo "Liukuva keskiarvo – Finnish")
+  * [Français](https://fr.wikipedia.org/wiki/Moyenne_mobile "Moyenne mobile – French")
+  * [עברית](https://he.wikipedia.org/wiki/%D7%9E%D7%9E%D7%95%D7%A6%D7%A2_%D7%A0%D7%A2 "ממוצע נע – Hebrew")
+  * [Bahasa Indonesia](https://id.wikipedia.org/wiki/Rata-rata_bergerak "Rata-rata bergerak – Indonesian")
+  * [Italiano](https://it.wikipedia.org/wiki/Media_mobile "Media mobile – Italian")
+  * [日本語](https://ja.wikipedia.org/wiki/%E7%A7%BB%E5%8B%95%E5%B9%B3%E5%9D%87 "移動平均 – Japanese")
+  * [한국어](https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%8F%99%ED%8F%89%EA%B7%A0 "이동평균 – Korean")
+  * [Македонски](https://mk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81_%D0%BD%D0%B0_%D0%BF%D0%BE%D0%B4%D0%B2%D0%B8%D0%B6%D0%BD%D0%B8_%D1%81%D1%80%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8 "Процес на подвижни средини – Macedonian")
+  * [Nederlands](https://nl.wikipedia.org/wiki/Voortschrijdend_gemiddelde "Voortschrijdend gemiddelde – Dutch")
+  * [Norsk bokmål](https://no.wikipedia.org/wiki/Flytende_gjennomsnitt "Flytende gjennomsnitt – Norwegian Bokmål")
+  * [Polski](https://pl.wikipedia.org/wiki/%C5%9Arednia_ruchoma "Średnia ruchoma – Polish")
+  * [Português](https://pt.wikipedia.org/wiki/M%C3%A9dia_m%C3%B3vel "Média móvel – Portuguese")
+  * [Русский](https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%B7%D1%8F%D1%89%D0%B0%D1%8F_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F "Скользящая средняя – Russian")
+  * [Svenska](https://sv.wikipedia.org/wiki/Glidande_medelv%C3%A4rde "Glidande medelvärde – Swedish")
+  * [Tagalog](https://tl.wikipedia.org/wiki/Moving_Average "Moving Average – Tagalog")
+  * [Українська](https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B2%D0%B7%D0%BD%D0%B5_%D1%81%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%94 "Ковзне середнє – Ukrainian")
+  * [اردو](https://ur.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D8%B1%DA%A9_%D8%A7%D9%88%D8%B3%D8%B7 "متحرک اوسط – Urdu")
+  * [Tiếng Việt](https://vi.wikipedia.org/wiki/Trung_b%C3%ACnh_tr%C6%B0%E1%BB%A3t "Trung bình trượt – Vietnamese")
+  * [中文](https://zh.wikipedia.org/wiki/%E7%A7%BB%E5%8B%95%E5%B9%B3%E5%9D%87 "移動平均 – Chinese")
+
+
+
+[Edit links](https://www.wikidata.org/wiki/Special:EntityPage/Q1130194#sitelinks-wikipedia "Edit interlanguage links")
+
+  * [Article](/wiki/Moving_average "View the content page \[c\]")
+  * [Talk](/wiki/Talk:Moving_average "Discuss improvements to the content page \[t\]")
+
+
+
+English
+
+
+
+
+  * [Read](/wiki/Moving_average)
+  * [Edit](/w/index.php?title=Moving_average&action=edit "Edit this page \[e\]")
+  * [View history](/w/index.php?title=Moving_average&action=history "Past revisions of this page \[h\]")
+
+
+
+Tools
+
+Tools
+
+move to sidebar hide
+
+Actions 
+
+  * [ Read](/wiki/Moving_average)
+  * [ Edit](/w/index.php?title=Moving_average&action=edit "Edit this page \[e\]")
+  * [ View history](/w/index.php?title=Moving_average&action=history "Past revisions of this page \[h\]")
+
+
+
+General 
+
+  * [What links here](/wiki/Special:WhatLinksHere/Moving_average "List of all English Wikipedia pages containing links to this page \[j\]")
+  * [Related changes](/wiki/Special:RecentChangesLinked/Moving_average "Recent changes in pages linked from this page \[k\]")
+  * [Upload file](//en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard "Upload files \[u\]")
+  * [Permanent link](/w/index.php?title=Moving_average&oldid=1361716028 "Permanent link to this revision of this page")
+  * [Page information](/w/index.php?title=Moving_average&action=info "More information about this page")
+  * [Cite this page](/w/index.php?title=Special:CiteThisPage&page=Moving_average&id=1361716028&wpFormIdentifier=titleform "Information on how to cite this page")
+  * [Get shortened URL](/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FMoving_average)
+  * [Switch to legacy parser](/w/index.php?title=Moving_average&useparsoid=0)
+
+
+
+Print/export 
+
+  * [Download as PDF](/w/index.php?title=Special:DownloadAsPdf&page=Moving_average&action=show-download-screen "Download this page as a PDF file")
+  * [Printable version](/w/index.php?title=Moving_average&printable=yes "Printable version of this page \[p\]")
+
+
+
+In other projects 
+
+  * [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Moving_averages)
+  * [Wikidata item](https://www.wikidata.org/wiki/Special:EntityPage/Q1130194 "Structured data on this page hosted by Wikidata \[g\]")
+
+
+
+Appearance
+
+move to sidebar hide
+
+From Wikipedia, the free encyclopedia
+
+Type of statistical measure over subsets of a dataset
+
+For other uses, see [Moving-average model](https://en.wikipedia.org/wiki/Moving-average_model "Moving-average model") and [Moving average (disambiguation)](https://en.wikipedia.org/wiki/Moving_average_\(disambiguation\) "Moving average \(disambiguation\)").
+
+[](https://en.wikipedia.org/wiki/File:Lissage_sinus_bruite_moyenne_glissante.svg)Smoothing of a noisy sine (blue curve) with a moving average (red curve).
+
+In [statistics](https://en.wikipedia.org/wiki/Statistics "Statistics"), a **moving average** (**rolling average** or **running average** or **moving mean**[1] or **rolling mean**) is a calculation to analyze data points by creating a series of [averages](https://en.wikipedia.org/wiki/Average "Average") of different selections of the full data set. Variations include: simple, cumulative, or weighted forms.
+
+Mathematically, a moving average is a type of [convolution](https://en.wikipedia.org/wiki/Convolution "Convolution"). Thus in [signal processing](https://en.wikipedia.org/wiki/Signal_processing "Signal processing") it is viewed as a [low-pass](https://en.wikipedia.org/wiki/Low-pass_filter "Low-pass filter") [finite impulse response](https://en.wikipedia.org/wiki/Finite_impulse_response "Finite impulse response") filter. Because the [boxcar function](https://en.wikipedia.org/wiki/Boxcar_function "Boxcar function") outlines its filter coefficients, it is called a **boxcar filter**. It is sometimes followed by [downsampling](https://en.wikipedia.org/wiki/Downsampling_\(signal_processing\) "Downsampling \(signal processing\)").
+
+Given a series of numbers and a fixed subset size, the first element of the moving average is obtained by taking the average of the initial fixed subset of the number series. Then the subset is modified by "shifting forward"; that is, excluding the first number of the series and including the next value in the series.
+
+A moving average is commonly used with [time series](https://en.wikipedia.org/w

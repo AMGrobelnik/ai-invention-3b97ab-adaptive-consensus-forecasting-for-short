@@ -1,0 +1,109 @@
+URL: https://arxiv.org/html/2604.18133v1
+Type: HTML
+Length: 101096 chars (truncated)
+
+--- Content ---
+
+##### Report GitHub Issue
+
+×
+
+Title:
+
+Content selection saved. Describe the issue below:
+
+Description:
+
+Submit without GitHub Submit in GitHub
+
+arXiv is now an independent nonprofit! [Learn more](https://info.arxiv.org/about) ×
+
+[ Back to arXiv ](/)
+
+[Why HTML?](https://info.arxiv.org/about/accessible_HTML.html) Report Issue [ Back to Abstract ](/abs/2604.18133v1 "Back to abstract page") [ Download PDF](/pdf/2604.18133v1 "Download PDF") [ ](javascript:toggleNavTOC\(\); "Toggle navigation") [ ](javascript:toggleReadingMode\(\); "Disable reading mode, show header and footer")
+
+  1. Abstract
+  2. I Introduction
+  3. II Classical MASs
+     1. II-A Perception
+     2. II-B Communication
+     3. II-C Decision-making
+     4. II-D Control
+  4. III Large Foundation Model–Based MASs
+     1. III-A Core Modules
+        1. III-A1 Role Definition
+        2. III-A2 Perception
+        3. III-A3 Planning
+        4. III-A4 Memory
+        5. III-A5 Execution
+     2. III-B Interaction Mechanisms
+        1. III-B1 Collaborative Architecture
+        2. III-B2 Task Orchestration
+        3. III-B3 Communication
+        4. III-B4 Human-Agent Interaction
+     3. III-C Hierarchical Optimization of LMASs
+        1. III-C1 Model Layer
+        2. III-C2 Knowledge Layer
+        3. III-C3 System Layer
+     4. III-D Emergent Collective Intelligence in LMASs
+        1. III-D1 Small-Scale Task Coordination
+        2. III-D2 Medium to Large-Scale Social Simulation
+     5. III-E Case Study: OpenClaw
+  5. IV Comparative Analysis of CMASs and LMASs
+     1. IV-A Architecture
+     2. IV-B Operating Mechanism
+     3. IV-C Adaptability
+     4. IV-D Application
+  6. V Future Directions
+     1. V-1 Co-evolution of CMASs and LMASs
+     2. V-2 Scaling Multimodality
+     3. V-3 Causality-Enhanced Reasoning
+     4. V-4 Device–Edge–Cloud Deployment
+     5. V-5 Embodied Intelligence
+     6. V-6 Ethics and Safety
+  7. VI Conclusion
+  8. References
+
+
+
+[ License: arXiv.org perpetual non-exclusive license ](https://info.arxiv.org/help/license/index.html#licenses-available)
+
+arXiv:2604.18133v1 [cs.AI] 20 Apr 2026
+
+# Multi-Agent Systems: From Classical Paradigms to Large Foundation Model-Enabled Futures
+
+Zixiang Wang, Mengjia Gong, Qiyu Sun, Jing Xu, , Shuai Mao, Xin Jin, Qing-Long Han, , and Yang Tang This work was supported in part by the National Natural Science Foundation of China (62233005, U2441245, U25B6002, 62503247) and Natural Science Foundation of Jiangsu Province (BK20230605). (Z. Wang and M. Gong contributed equally to this work. Corresponding authors: Jing Xu, Qing-Long Han, Yang Tang.)Z. Wang, M. Gong, J. Xu, and Y. Tang are with the Key Laboratory of Smart Manufacturing in Energy Chemical Process, Ministry of Education, East China University of Science and Technology, Shanghai 200237, China (e-mail: y20250075@mail.ecust.edu.cn; 23012887@mail.ecust.edu.cn; jingxu@ecust.edu.cn; yangtang@ecust.edu.cn).Q. Sun is with the School of Information Science and Engineering, East China University of Science and Technology, Shanghai 200237, China (email: qiyu_sun@ecust.edu.cn).S. Mao is with the School of Electrical Engineering and Automation, Nantong University, Nantong 226019, China (e-mail: mshecust@163.com).X. Jin is with the Research Institute of Intelligent Complex Systems, Fudan University, Shanghai 200433, China (xinjin@fudan.edu.cn)Q.-L. Han is with the School of Science, Computing and Engineering Technologies, Swinburne University of Technology, Hawthorn VIC 3122, Australia (e-mail: qhan@swin.edu.au).
+
+###### Abstract
+
+With the rapid advancement of artificial intelligence, multi-agent systems (MASs) are evolving from classical paradigms toward architectures built upon large foundation models (LFMs). This survey provides a systematic review and comparative analysis of classical MASs (CMASs) and LFM-based MASs (LMASs). First, within a closed-loop coordination framework, CMASs are reviewed across four fundamental dimensions: perception, communication, decision-making, and control. Beyond this framework, LMASs integrate LFMs to lift collaboration from low-level state exchanges to semantic-level reasoning, enabling more flexible coordination and improved adaptability across diverse scenarios. Then, a comparative analysis is conducted to contrast CMASs and LMASs across architecture, operating mechanism, adaptability, and application. Finally, future perspectives on MASs are presented, summarizing open challenges and potential research opportunities.
+
+###### Index Terms: 
+
+Artificial intelligence, Multi-agent System, Large foundation model, Agentic AI. 
+
+##  I Introduction
+
+Multi-agent systems (MASs) have become a core artificial intelligence research paradigm with broad applications in multiple disciplines, including robotics [1], social intelligence [2], and satellite systems [3]. Inspired by biological swarms and functional requirements of complex distributed systems [4, 5], MASs focus on how multiple autonomous agents achieve global coordination or collective intelligence through interaction [6]. Compared with single-agent systems, MASs provide a natural framework for modeling complex interactions and coordination among multiple autonomous entities in real-world environments [7, 8].
+
+In this survey, MASs that do not incorporate large foundation models (LFMs) are collectively referred to as classical MASs (CMASs) [9, 10]. CMASs rely on explicitly designed system models or task-specific learning mechanisms. From a methodological perspective, existing CMASs research can be broadly categorized into model-based and learning-based approaches. Model-based research has gradually established several classical problem domains and theoretical frameworks, including consensus control [11], formation control [12], task scheduling [13], and bio-inspired optimization [14]. These studies typically assume modelable systems and clear objectives to ensure provable stability and performance [9]. However, in scenarios with unmodelable environments, unknown system dynamics and partial observability, reliance on explicit modeling and control design is often limited. As a result, learning-based methods such as multi-agent reinforcement learning (MARL) have emerged as an important alternative, enabling agents to learn coordinated policies through interaction without accurate models [15]. While this paradigm partially mitigates model dependency in complex settings, MARL still suffers from limitations in sample efficiency, stability, interpretability, and generalization [16].
+
+Figure 1:  An overview of the paradigm shift from CMASs to LMASs. CMASs rely on model-based or learning-based coordination and are typically task-specific and structure-dependent. LMASs leverage LFMs to enable planning, reasoning, and zero/few-shot generalization, thereby supporting more open-ended and complex applications. 
+
+The limitations of CMASs motivate the exploration of more general approaches with reasoning capabilities, leading to the integration of large foundation models (LFMs) into MASs [17]. In the context of MASs, LFMs serve as the cognitive core of agents. They enable agents to interpret unstructured multimodal inputs, maintain contextual understanding, reason over complex tasks, and generate high-level actions or interaction messages [18]. This shifts agent operation away from predefined system models, handcrafted rules, or task-specific policies in CMASs toward semantic-level perception and language-based interaction, enabling more flexible coordination [19]. This evolution marks a fundamental paradigm shift from task-specific, environment-constrained CMASs to more adaptive, general-purpose, and cognitively empowered LFM-based MASs (LMASs). By leveraging the pretrained knowledge and reasoning abilities of LFMs, these systems can perform complex multi-step planning, knowledge retrieval, and high-level decision-making [20, 21]. As illustrated in Fig. 1, unlike CMASs tailored to fixed environments, LMASs generalize well and accumulate experience across tasks, supporting flexible collaboration in open, dynamic scenarios [22, 23].
+
+The existing surveys on LMASs primarily focus on the LFM-based paradigm and summarize system architectures, coordination mechanisms, and applications [8, 20, 24, 19, 25]. Unlike these surveys that examine LMASs in isolation, we propose a unified perspective bridging CMASs and LMASs. LMASs are not a replacement for CMASs, but rather a complementary extension that enhances classical systems with high-level reasoning and generalization, while CMASs remain essential for reliable low-level control and theoretical guarantees. Through a fine-grained, multi-dimensional analysis of their architectural and methodological connections, we aim to facilitate their synergistic co-evolution and joint advancement for future research.
+
+The main contributions are as follows:
+
+1) This survey provides a comprehensive overview of core theories and recent advances in MASs, covering both CMASs and LMASs.
+
+2) CMAS and LMAS paradigms are compared from both theoretical and applied perspectives, highlighting their similarities and differences and revealing how paradigm shifts reshape MASs.
+
+3) Key research challenges and potential future directions for the development of MASs are discussed.
+
+Section II provides a structured review of CMASs across several key dimensions. Section III offers a systematic analysis of LMASs from multiple core aspects. Section IV presents a comparative analysis to elucidate the similarities, differences, and logic behind the paradigm shift from CMASs to LMASs. Finally, Section V discusses future research directions and emerging trends in MASs.
+
+##  II Classical MASs
+
+In nature, social organisms such as bird flocks, ant colonies, and bee swarms exhibit stable and efficient collective behaviors even without centralized control [4]. Such phenomena have inspired research on swarm intelligence, whose core principle emphasizes the emergence of collective-level coordination and

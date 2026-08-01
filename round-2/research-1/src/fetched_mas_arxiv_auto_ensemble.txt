@@ -1,0 +1,75 @@
+URL: https://arxiv.org/html/2010.08158v2
+Type: HTML
+Length: 107730 chars (truncated)
+
+--- Content ---
+
+  1. 1 Introduction
+  2. 2 Related Work
+     1. 2.1 Weekly Forecasting
+     2. 2.2 Meta-Learning for Forecast Combination
+     3. 2.3 Global Models in Forecasting
+  3. 3 Methodology
+     1. 3.1 Base Models
+        1. 3.1.1 A General Base Model Pool
+        2. 3.1.2 Base Models for Weekly Forecasting
+           1. Dynamic Harmonic Regression ARIMA
+           2. Recurrent Neural Networks with Long Short-Term Memory Cells
+        3. 3.1.3 Base Model Pools for Analysis
+     2. 3.2 Meta-Learning Architectures
+        1. 3.2.1 Feature-based Meta-Learning
+        2. 3.2.2 Stacking
+     3. 3.3 Meta-Learning Algorithms
+  4. 4 Experimental Framework and Results
+     1. 4.1 Datasets
+     2. 4.2 Error Metrics
+     3. 4.3 Benchmarks and Variants
+     4. 4.4 Statistical Tests of the Results
+  5. 5 Results and Discussion
+     1. 5.1 Main Accuracy Results
+        1. 5.1.1 Naming of Model Combinations
+        2. 5.1.2 Grouping of Sub-Experiments
+        3. 5.1.3 Best-performing Model Variant: Stack_LR_S_Log_WeekSel
+        4. 5.1.4 Reasons for the Better Performance of Stack_LR_S_Log_WeekSel
+        5. 5.1.5 Performance of Simple Averaging and Stack_LR_S_Log_WeekSel
+        6. 5.1.6 Time Series Features as Additional Inputs
+        7. 5.1.7 Number of Meta-Learners
+     2. 5.2 Statistical Testing Results
+     3. 5.3 Computational Performance
+     4. 5.4 Individual Model Contributions in Optimal Oracle Combination Approach
+     5. 5.5 Analysis of Combination Weights
+     6. 5.6 Applicability of the Proposed Method to Series with Other Frequencies
+  6. 6 Conclusions and Future Research
+
+
+
+License: arXiv.org perpetual non-exclusive license
+
+arXiv:2010.08158v2 [cs.LG] 03 Dec 2023
+
+# An Accurate and Fully-Automated Ensemble Model for Weekly Time Series Forecasting
+
+Rakshitha Godahewa  Department of Data Science and Artificial Intelligence   
+Monash University, Australia.  Corresponding Author: rakshitha.godahewa@monash.edu  Christoph Bergmeir  Department of Data Science and Artificial Intelligence   
+Monash University, Australia.  Geoffrey I. Webb  Department of Data Science and Artificial Intelligence   
+Monash University, Australia.  Pablo Montero-Manso  University of Sydney, Australia 
+
+###### Abstract
+
+Many businesses and industries require accurate forecasts for weekly time series nowadays. However, the forecasting literature does not currently provide easy-to-use, automatic, reproducible and accurate approaches dedicated to this task. We propose a forecasting method in this domain to fill this gap, leveraging state-of-the-art forecasting techniques, such as forecast combination, meta-learning, and global modelling. We consider different meta-learning architectures, algorithms, and base model pools. Based on all considered model variants, we propose to use a stacking approach with lasso regression which optimally combines the forecasts of four base models: a global Recurrent Neural Network (RNN) model, Theta, Trigonometric Box–Cox ARMA Trend Seasonal (TBATS), and Dynamic Harmonic Regression ARIMA (DHR-ARIMA), as it shows the overall best performance across seven experimental weekly datasets on four evaluation metrics. Our proposed method also consistently outperforms a set of benchmarks and state-of-the-art weekly forecasting models by a considerable margin with statistical significance. Our method can produce the most accurate forecasts, in terms of mean sMAPE, for the M4 weekly dataset among all benchmarks and all original competition participants.
+
+##  1 Introduction
+
+Even though weekly time series are an important type of series in many business contexts, forecasters have traditionally focused more on series with lower or higher granularity. The M3 and M4 competitions (Makridakis and Hibon, 2000; Makridakis et al., 2018) were dominated by monthly series, besides strong presences of quarterly and yearly series. On the other hand, daily and sub-daily series also gain considerable attention as they often show multiple seasonalities which makes them an interesting field of study (Bandara et al., 2019a; O’Hara-Wild and Hyndman, 2018). 
+
+Weekly time series generally have only a single seasonality with a long cycle, i.e., a yearly seasonality with a seasonal cycle of approximate length 52.18, which is a large and a non-integer value compared with the other commonly considered seasonalities such as quarterly and monthly. On the other hand, when an integer seasonality is required, there are two possible values, 52 and 53, depending on the year. Selection between these integer and non-integer values for the seasonal period depends on the situation. This particular seasonality needs to be properly accounted for in the modelling. Furthermore, due to the long seasonal cycle, weekly series often do not have data spanning over two full periods (two years) where this has consequences for the modelling process.
+
+Even though modelling weekly time series is not as popular a use case as modelling quarterly and monthly series, weekly series are very important in practice. As storing and processing large amounts of data is almost trivial nowadays, and business processes become more and more automated, many businesses that have traditionally operated on quarterly or monthly bases are now operating on a weekly time scale, and consequently, practitioners are often interested in forecasting product sales on a weekly basis.
+
+Consequently, in the M4, the best-performing methods in the weekly category were quite different to the overall winning methods. The method that won the M4-weekly category was a solution based on the commercial Forecast Pro software, discussed in detail by Darin and Stellwagen (2020), where notably those authors also argue that the M4 in general is not very representative for a usual business situation but “the weekly data are perhaps the most similar to business data.” Though the method of Darin and Stellwagen (2020) is very accurate, it requires a significant amount of manual intervention and thorough domain knowledge to retrieve good forecasts, and it is based on a proprietary software.
+
+On the other hand, the methods that performed overall well in the competition popularised important methodological innovations in the forecasting field. Namely 1) forecast combination (ensembling) with meta-learning, as used in the second-winning method from Montero-Manso et al. (2020) that combines the forecasts of a set of base algorithms, and 2) the use of global forecasting models (Januschowski et al., 2020), as in the winning method from Smyl (2020), which is a global forecasting method (that also uses ensembling at different stages of the algorithm).
+
+The main contribution of this paper is to introduce an accurate, simple, fully-automated, publicly available, and reproducible weekly forecasting method using state-of-the-art forecasting practices of global forecasting models and forecast combination. In particular, we propose an automated meta-learning ensemble forecasting model for weekly time series forecasting. We analyse different base model pools where the forecasts of the base models are combined using different meta-learning architectures that are based on features, such as the architecture of Montero-Manso et al. (2020), and on stacking (Wolpert, 1992). Furthermore, we use three meta-learning algorithms: linear regression, lasso regression (Tibshirani, 1994), and eXtreme Gradient Boosting (XGBoost, Chen and Guestrin, 2016). Based on all considered model variants, the stacking approach which combines the forecasts of four base models: a globally trained Recurrent Neural Network (RNN, Hewamalage et al., 2021) and three univariate forecasting models: Theta (Assimakopoulos and Nikolopoulos, 2000), Trigonometric Box-Cox ARMA Trend Seasonal (TBATS, Livera et al., 2011), and Dynamic Harmonic Regression Auto-Regressive Integrated Moving Average (DHR-ARIMA, Hyndman and Athanasopoulos, 2018), using lasso regression shows the overall best performance. The sub-models that we use in this best performing proposed method include both global and local forecasting models that are especially suitable for weekly forecasting where the most suitable sub-models are automatically selected, and their forecasts are combined using the lasso regression meta-learning algorithm. Hence, this weekly forecasting method in particular outperforms a set of state-of-the-art weekly forecasting benchmarks with statistical significance across seven experimental datasets on four error metrics. Furthermore, our method produces the most accurate forecasts for the M4 weekly dataset based on the mean of the symmetric Mean Absolute Percentage Error (sMAPE), compared with all original competition participants. Our method is fully-automated and domain knowledge is not required to obtain the forecasts. Since our method does not use any seasonal features extracted from the series, it is applicable to any weekly dataset irrespective of the series length. In this study, we use publicly available benchmark datasets that are representative for many real-world applications. However, as their size is limited, when scaling the method to larger datasets, some of our recommendations and modelling choices within the framework, for example the use of lasso regression, may need to be revisited. All implementations related to the method are publicly available at: <https://github.com/rakshitha123/WeeklyForecasting>. Out of our seven benchmark datasets, five datasets are created by aggregating series with higher granularities. We make all the aggregated weekly datasets publicly available for further research use111<https://github.com/rakshitha123/WeeklyForecasting/tree/master/datasets>.
+
+The remainder of this paper is organised as follows: Section 2 reviews the related work. Section 3 explains the main components of our analysis including the details of the base forecasting model pools, meta-learning architectures and algorithms used for aggregating forecasts. Section 4 explains our experimen

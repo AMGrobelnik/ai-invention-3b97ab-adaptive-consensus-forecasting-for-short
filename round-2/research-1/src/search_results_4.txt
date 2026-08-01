@@ -1,0 +1,39 @@
+Search: challenges applying ensemble forecasting real-world short time series
+Found: 9 results
+
+1. Addressing Challenges in Time Series Forecasting
+   https://arxiv.org/html/2503.20148v1
+   For regression tasks in TS forecasting, the output of the ensemble is a continuous value that represents the predicted future value of the TS....
+
+2. Navigating the challenges of time series forecasting
+   https://h2o.ai/blog/2023/navigating-the-challenges-of-time-series-forecasting/
+   Real-world challenges of building forecasting systems: Data Quality: Intermittent data, sparsity, new time series, missing time stamps, gaps ......
+
+3. Time Series Prediction Methodology and Ensemble Model ...
+   https://www.mdpi.com/2079-9292/12/13/2811
+   by M Kim · 2023 · Cited by 16 — The experimental results of the ensemble model combining the three time series models showed 98.43% accuracy in power consumption....
+
+4. Time Series Forecasting Real-World Challenges: Part 1
+   https://medium.com/@ODAIAai/time-series-forecasting-real-world-challenges-part-1-436800c97032
+   The main challenge in making time series forecasts coincides with the first step of the process, research! Much of the existing research on time series models ......
+
+5. forecasting - Ensemble time series model - Cross Validated
+   https://stats.stackexchange.com/questions/47950/ensemble-time-series-model
+   I need to automate time-series forecasting, and I don't know in advance the features of those series (seasonality, trend, noise, etc). My aim is not to ......
+
+6. A real-world application of Ensemble Methods in time ...
+   https://www.linkedin.com/pulse/real-world-application-ensembles-method-time-series-will-y-zhang
+   We discovered that applying Ensemble Methods to Time Series Forecasting produced exceptional prediction performance....
+
+7. ENSEMBLES FOR TIME SERIES FORECASTING
+   https://web.cs.dal.ca/~ltorgo/CV/Thesis/VitorCerqueira_PhD.pdf
+   by VMA CERQUEIRA · Cited by 5 — One of the main challenges when applying ensemble learning methods is the determination of which model is stronger in a given point in time (Jacobs, 1995)....
+
+8. The ensemble approach to forecasting: A review and ...
+   https://www.sciencedirect.com/science/article/abs/pii/S0968090X21003594
+   by H Wu · 2021 · Cited by 221 — In this paper we review and synthesize methods of ensemble forecasting with a unifying framework, categorizing ensemble methods into two broad and not mutually ......
+
+9. Adaptive demand forecasting framework with weighted ... - PMC
+   https://pmc.ncbi.nlm.nih.gov/articles/PMC12586704/
+   by IM Hammam · 2025 · Cited by 10 — This makes it challenging to establish precise mathematical models. For decades, time series forecasting has been studied across different ......
+

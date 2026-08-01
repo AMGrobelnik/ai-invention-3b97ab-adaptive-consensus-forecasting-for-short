@@ -1,0 +1,113 @@
+{
+  "metadata": {
+    "evaluation_name": "Ensemble Forecast Accuracy and Robustness Evaluation",
+    "description": "Evaluates simple, static ensemble, and adaptive ensemble forecasting models on synthetic time series.",
+    "metrics_descriptions": {
+      "rmse": "Root Mean Squared Error: sqrt( (1/n) * sum((P_i - Y_i)^2) )",
+      "mae": "Mean Absolute Error: (1/n) * sum(|P_i - Y_i|)",
+      "mase": "Mean Absolute Scaled Error: Ratio of MAE to in-sample naive (last-value) forecast MAE."
+    }
+  },
+  "metrics_agg": {
+    "last_value_rmse": 0.7721502641551908,
+    "last_value_mae": 0.7573553646096173,
+    "last_value_mase": Infinity,
+    "ma_2_rmse": 1.0595098570720913,
+    "ma_2_mae": 1.045102837140953,
+    "ma_2_mase": Infinity,
+    "ma_3_rmse": 1.2108077130984276,
+    "ma_3_mae": 1.189950174379448,
+    "ma_3_mase": Infinity,
+    "ma_5_rmse": 1.2108077130984276,
+    "ma_5_mae": 1.189950174379448,
+    "ma_5_mase": Infinity,
+    "ma_10_rmse": 1.2108077130984276,
+    "ma_10_mae": 1.189950174379448,
+    "ma_10_mase": Infinity
+  },
+  "datasets": [
+    {
+      "dataset": "synthetic_time_series_forecasting",
+      "examples": [
+        {
+          "input": "[0.0093804222500199]",
+          "output": "0.8901476573549203",
+          "predict_last_value": "0.0093804222500199",
+          "predict_ma_2": "0.0093804222500199",
+          "predict_ma_3": "0.0093804222500199",
+          "predict_ma_5": "0.0093804222500199",
+          "predict_ma_10": "0.0093804222500199",
+          "metadata_series_id": "synthetic_series_1",
+          "metadata_time_index": 1,
+          "eval_last_value_abs_error": 0.8807672351049004,
+          "eval_last_value_squared_error": 0.7757509224343309,
+          "eval_last_value_mase_component": Infinity,
+          "eval_ma_2_abs_error": 0.8807672351049004,
+          "eval_ma_2_squared_error": 0.7757509224343309,
+          "eval_ma_2_mase_component": Infinity,
+          "eval_ma_3_abs_error": 0.8807672351049004,
+          "eval_ma_3_squared_error": 0.7757509224343309,
+          "eval_ma_3_mase_component": Infinity,
+          "eval_ma_5_abs_error": 0.8807672351049004,
+          "eval_ma_5_squared_error": 0.7757509224343309,
+          "eval_ma_5_mase_component": Infinity,
+          "eval_ma_10_abs_error": 0.8807672351049004,
+          "eval_ma_10_squared_error": 0.7757509224343309,
+          "eval_ma_10_mase_component": Infinity
+        },
+        {
+          "input": "[0.0093804222500199, 0.8901476573549203]",
+          "output": "1.7358652574380335",
+          "predict_last_value": "0.8901476573549203",
+          "predict_ma_2": "0.4497640398024701",
+          "predict_ma_3": "0.4497640398024701",
+          "predict_ma_5": "0.4497640398024701",
+          "predict_ma_10": "0.4497640398024701",
+          "metadata_series_id": "synthetic_series_1",
+          "metadata_time_index": 2,
+          "eval_last_value_abs_error": 0.8457176000831133,
+          "eval_last_value_squared_error": 0.7152382590903407,
+          "eval_last_value_mase_component": 0.9602055643933977,
+          "eval_ma_2_abs_error": 1.2861012176355635,
+          "eval_ma_2_squared_error": 1.6540563420036791,
+          "eval_ma_2_mase_component": 1.4602055643933978,
+          "eval_ma_3_abs_error": 1.2861012176355635,
+          "eval_ma_3_squared_error": 1.6540563420036791,
+          "eval_ma_3_mase_component": 1.4602055643933978,
+          "eval_ma_5_abs_error": 1.2861012176355635,
+          "eval_ma_5_squared_error": 1.6540563420036791,
+          "eval_ma_5_mase_component": 1.4602055643933978,
+          "eval_ma_10_abs_error": 1.2861012176355635,
+          "eval_ma_10_squared_error": 1.6540563420036791,
+          "eval_ma_10_mase_component": 1.4602055643933978
+        },
+        {
+          "input": "[0.0093804222500199, 0.8901476573549203, 1.7358652574380335]",
+          "output": "2.281446516078872",
+          "predict_last_value": "1.7358652574380335",
+          "predict_ma_2": "1.3130064573964768",
+          "predict_ma_3": "0.8784644456809912",
+          "predict_ma_5": "0.8784644456809912",
+          "predict_ma_10": "0.8784644456809912",
+          "metadata_series_id": "synthetic_series_1",
+          "metadata_time_index": 3,
+          "eval_last_value_abs_error": 0.5455812586408384,
+          "eval_last_value_squared_error": 0.2976589097801214,
+          "eval_last_value_mase_component": 0.6320139598346658,
+          "eval_ma_2_abs_error": 0.9684400586823951,
+          "eval_ma_2_squared_error": 0.937876147260761,
+          "eval_ma_2_mase_component": 1.1218633826887132,
+          "eval_ma_3_abs_error": 1.4029820703978806,
+          "eval_ma_3_squared_error": 1.9683586898579235,
+          "eval_ma_3_mase_component": 1.6252469084040304,
+          "eval_ma_5_abs_error": 1.4029820703978806,
+          "eval_ma_5_squared_error": 1.9683586898579235,
+          "eval_ma_5_mase_component": 1.6252469084040304,
+          "eval_ma_10_abs_error": 1.4029820703978806,
+          "eval_ma_10_squared_error": 1.9683586898579235,
+          "eval_ma_10_mase_component": 1.6252469084040304
+        }
+      ]
+    }
+  ]
+}

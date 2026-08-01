@@ -1,0 +1,146 @@
+URL: https://robjhyndman.com/papers/fforms.pdf
+Type: PDF
+Length: 85497 chars (truncated)
+
+--- Content ---
+
+Meta-learning how to forecast time
+series
+Thiyanga S Talagala
+Department of Statistics, Faculty of Applied Sciences
+University of Sri Jayewardenepura, Sri Lanka.
+Email: ttalagala@sjp.ac.lk
+Corresponding author
+Rob J Hyndman
+Department of Econometrics and Business Statistics,
+Monash University, VIC 3800, Australia.
+Email: rob.hyndman@monash.edu
+George Athanasopoulos
+Department of Econometrics and Business Statistics,
+Monash University, VIC 3145, Australia.
+Email: george.athanasopoulos@monash.edu
+14 December 2022
+JEL classification: C10,C14,C22
+
+Meta-learning how to forecast time
+series
+Abstract
+Features of time series are useful in identifying suitable models for forecasting. We present a
+general framework, labelled FFORMS (Feature-based FORecast Model Selection), which selects
+forecast models based on features calculated from each time series. The FFORMS framework
+builds a mapping that relates the features of a time series to the “best” forecast model using a
+classification algorithm such as a random forest. The framework is evaluated using time series
+from the M-forecasting competitions and is shown to yield forecasts that are almost as accurate
+as state-of-the-art methods, but are much faster to compute. We use model-agnostic machine
+learning interpretability methods to explore the results and to study what types of time series
+are best suited to each forecasting model.
+Keywords: Algorithm selection problem, Black-box models, Random forest, Machine learning
+interpretability, Visualization
+1 Introduction
+Forecasting is a key activity for many businesses in order to operate efficiently. The rapid
+advances in computing technologies have enabled businesses to keep track of large numbers
+of time series. Hence, it is becoming increasingly common to have to regularly forecast many
+millions of time series. For example, large scale businesses may be interested in forecasting
+sales, cost, and demand for thousands of products across various locations, warehouses, etc.
+Technology companies such as Google collect many millions of daily time series such as web-
+click logs, web search counts, queries, revenues, number of users for different services, etc.
+Such large collections of time series require fast automated procedures generating accurate
+forecasts. The scale of these tasks has raised some computational challenges that we seek to
+address by proposing a new fast algorithm for model selection and time series forecasting. A
+key component of our work is in studying how this algorithm works, by identifying what types
+of time series should be forecast with the various available models.
+2
+
+Meta-learning how to forecast time series
+Selecting the most appropriate model for forecasting a given time series can be challenging. Two
+of the most commonly used automated algorithms are the ETS algorithm of Hyndman et al.
+(2002) and the automatic ARIMA algorithm of Hyndman & Khandakar (2008). Both algorithms
+are implemented in the forecast package in R (R Core Team 2022; Hyndman et al. 2021). In
+this paradigm, a class of models is selected in advance, and many models within that class are
+estimated for each time series. The model with the smallest AICc value is chosen and used for
+forecasting. This approach relies on the expert judgement of the forecaster in first selecting the
+most appropriate class of models to use, as it is not usually possible to compare AICc values
+between model classes due to differences in the way the likelihood is computed, and the way
+initial conditions are handled.
+An alternative approach, which avoids selecting a class of models a priori, is to use a simple
+“hold-out” test set; but then there is often insufficient data to draw a reliable conclusion. To
+overcome this drawback, time series cross-validation can be used (Racine 2000; Hyndman &
+Athanasopoulos 2021); then models from many different classes may be applied, and the model
+with the lowest cross-validated MSE selected. However, this increases the computation time
+involved considerably (at least to order n2 where n is the number of series to be forecast).
+Clearly, there is a need for a fast and scalable algorithm to automate the process of selecting
+models with the aim of forecasting. We refer to this process as forecast-model selection. We
+propose a general meta-learning framework using features of the time series to select the class
+of models, or even the specific model, to be used for forecasting. The forecast-model selection
+process is carried out using a classification algorithm — we use the time series features as inputs,
+and the “best” forecasting model as the output. The classifier is built using a large historical
+collection of time series, in advance of the forecasting task at hand. Hence, this is an “offline”
+procedure.
+The “online” process of generating forecasts only involves calculating the features of a time series
+and using the pre-trained classifier to identify the best forecasting model. Hence, generating
+forecasts only involves the estimation of a single forecasting model, with no need to estimate
+large numbers of models within a class, or to carry out a computationally-intensive cross-
+validation procedure. We refer to this general framework as FFORMS (Feature-based FORecast-
+Model Selection).
+Currently, there are two methods motivated and using the FFORMS framework as their back-
+bone. Montero-Manso et al. (2020) proposed FFORMA (Feature-based FORecast Model Averag-
+ing) which includes, a gradient boosting algorithm with a custom objective function to train the
+Talagala, Hyndman, Athanasopoulos: 14 December 2022
+3
+
+Meta-learning how to forecast time series
+meta-learner to obtain weights for forecast combinations. FFORMA was ranked as the second
+most accurate method in the M4-competition. Talagala, Li & Kang (2022) proposed FFORMPP
+(Feature-based FORecast Model Performance Prediction) which includes efficient Bayesian
+multivariate surface regression to model forecast error as a function of features. FFORMPP
+allows rankings of models according to their relative forecasting performance. Both these ap-
+proaches are considerably slower (and arguably prohibitively slower in an operational sense)
+than FFORMS. However, the proposed methods show that if we are willing to sacrifice some
+speed, greater accuracy can be achieved using the FFORMS framework. As we will see in what
+follows the FFORMS algorithm provides a method that achieves reasonably accurate forecasts
+within a limited timeline setting.
+There have been several recent studies on the use of meta-learning approaches to automate
+forecast model selection based on features computed from the time series (Shah 1997; Prudêncio
+& Ludermir 2004; Lemke & Gabrys 2010; Kück, Crone & Freitag 2016). However, to the best
+of our knowledge, a very limited effort has been made to understand how the meta-learners
+make their decisions and what is really happening inside these complex model structures. To
+fill these gaps, this paper makes a first step towards providing a comprehensive analysis of the
+relationship between time series features and forecast model selection using machine learning
+interpretability techniques. We try to answer the following questions: i) What are the similarities
+identified by the meta-learner between model classes? ii) Which features contribute most to
+the classification process? iii) How are features related to the property being modelled? iv)
+How do features interact with each other to identify a suitable forecasting model? We believe
+addressing these questions can enhance the transparency of the model predictions and build
+trust in model’s predictions.
+The remainder of the paper is structured as follows. We review the related work in Section 2.
+In Section 3 we explain the detailed components and procedures of our proposed framework
+for forecast model selection. Section 4 presents the forecasting results in application to the
+M4-competition data. Section 5 presents the results of what is happening under the hood of
+FFORMS, followed by some conclusions and suggestions for future work in Section 6.
+2 Related work
+2.1 Time series features
+Reid (1972) points out that the performance of forecasting methods changes according to the
+nature of the data. Exploring the reasons for these variations may be useful in selecting the
+Talagala, Hyndman, Athanasopoulos: 14 December 2022
+4
+
+Meta-learning how to forecast time series
+most appropriate model. In response to the results of the M3 competition (Makridakis & Hibon
+2000), similar ideas have been put forward by others. Hyndman (2001), Lawrence (2001) and
+Armstrong (2001) argue that the characteristics of a time series may provide useful insights into
+which methods are most appropriate for forecasting.
+Rather than work with the time series directly at the level of individual observations, we propose
+analysing time series via an associated “instance space” formed by features of the time series. A
+time series feature is any measurable characteristic of the time series. For example, Figure 1 (left
+panel) shows the time-domain representation of six time series taken from the M3 competition
+(Makridakis & Hibon 2000), while Figure 1 (right panel) shows a feature-based representation
+of the same time series. Here only two features are considered: the strength of seasonality and
+the strength of trend, calculated based on the measures introduced by Wang, Smith-Miles &
+Hyndman (2009). Time series in the lower right quadrant of the scatter plot are non-seasonal
+but trended, while there is only one series with both high trend and high seasonality. We also
+see how the degree of seasonality and trend varies between series. Other examples of time
+series features include autocorrelation, spectral entropy and measures of self-similarity and
+nonlinearity. Fulcher & Jones (2014) identified 9000 operations to extract features from time
+series.
+The choice of the most appropriate set of features depends on both the nature of the time series
+being analys

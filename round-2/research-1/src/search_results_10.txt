@@ -1,0 +1,40 @@
+Search: online model selection time series forecasting
+Found: 10 results
+
+1. Evaluation-free Time-series Forecasting Model Selection via ...
+   https://dl.acm.org/doi/10.1145/3715149
+   AutoForecast consists of two-phases: offline training of the meta-learner and online inference that aims at selecting the appropriate model at test time. We ......
+
+2. Online Explainable Model Selection for Time Series Forecasting
+   https://ieeexplore.ieee.org/document/10302609/
+   by A Saadallah · 2023 · Cited by 8 — In this paper, we perform an online single model selection for time series forecasting by using an adaptive clustering method to compute the RoCs of candidate ......
+
+3. AutoForecast: Automatic Time-Series Forecasting Model Selection
+   https://ryanrossi.com/pubs/AutoForecast-CIKM22.pdf
+   by M Abdallah · 2022 · Cited by 36 — In this work, we develop techniques for fast automatic selection of the best forecasting model for a new unseen time-series dataset, without having to first ......
+
+4. Efficient Model Selection for Time Series Forecasting via LLMs
+   https://arxiv.org/abs/2504.02119
+   by W Wei · 2025 · Cited by 7 — Model selection is a critical step in time series forecasting, traditionally requiring extensive performance evaluations across various datasets ......
+
+5. Time series forecasting - Model Selection : r/AskStatistics
+   https://www.reddit.com/r/AskStatistics/comments/1bkctt8/time_series_forecasting_model_selection/
+   Hi all, I have historical data on customer contracts. I know the date a customer terminated their contract and the date they notified of this termination. ......
+
+6. Efficient Model Selection for Time Series Forecasting via LLMs
+   https://openreview.net/forum?id=LiuBHKSiHk
+   Model selection is a critical step in time series forecasting, traditionally requiring extensive performance evaluations across various ......
+
+7. [Discussion] online time series forecasting
+   https://www.reddit.com/r/statistics/comments/1qpj8ma/discussion_online_time_series_forecasting/
+
+8. Time series model selection based on demand
+   https://stats.stackexchange.com/questions/638657/time-series-model-selection-based-on-demand
+
+9. Sequential semi-automatic model selection of time series forecasting
+   https://stats.stackexchange.com/questions/187224/sequential-semi-automatic-model-selection-of-time-series-forecasting
+
+10. Forecast model selection
+   https://robjhyndman.com/hyndsight/model-selection.html
+   If you are selecting between model classes, then you need to use either a training/test split, or (preferably) a time-series cross-validation procedure....
+

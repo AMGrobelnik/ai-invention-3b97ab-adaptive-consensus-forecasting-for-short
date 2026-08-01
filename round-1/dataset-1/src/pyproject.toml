@@ -1,0 +1,13 @@
+[project]
+name = "gen_art_dataset_1"
+version = "0.1.0"
+description = "Short synthetic time series dataset for trend and noise evaluation"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy==2.5.1",
+    "pandas==3.0.5",
+    "scikit-learn==1.9.0",
+    "scipy==1.18.0",
+    "matplotlib==3.11.1",
+    "requests==2.34.2"
+]

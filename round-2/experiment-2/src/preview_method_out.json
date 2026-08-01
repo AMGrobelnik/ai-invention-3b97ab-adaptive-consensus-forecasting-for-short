@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "method_name": "Adaptive Multi-Agent Ensemble Experiment",
+    "description": "Evaluation of a cooperative multi-agent ensemble with adaptive weighting for short time series, adapted to sliding window data format.",
+    "parameters": {
+      "alpha_ema": 0.2
+    },
+    "aggregate_statistics": {
+      "adaptive_ensemble": {
+        "rmse": 9.38353023250816,
+        "mae": 6.714354102490297
+      },
+      "static_ensemble": {
+        "rmse": 9.376530030136829,
+        "mae": 6.702420413370782
+      },
+      "agent_last_value": {
+        "rmse": 9.454322384315613,
+        "mae": 6.823758293290235
+      },
+      "agent_ma_2": {
+        "rmse": 9.318607231419783,
+        "mae": 6.740489856262768
+      },
+      "agent_ma_3": {
+        "rmse": 9.230012639810413,
+        "mae": 6.736072550516323
+      },
+      "agent_ma_5": {
+        "rmse": 9.482744462498843,
+        "mae": 6.801140069879433
+      },
+      "agent_ma_10": {
+        "rmse": 9.895422606866967,
+        "mae": 6.982045731975919
+      },
+      "best_simple_agent_oracle": {
+        "rmse": 9.230012639810413,
+        "mae": 6.736072550516323
+      }
+    }
+  },
+  "datasets": [
+    {
+      "dataset": "synthetic_time_series_forecasting",
+      "examples": [
+        {
+          "input": "[17.308102683032253, 15.4248820858856, 12.25074786530197, 15.47539822544745, 12.821235885224345, 12.979082088689733, 15.102833093257376, 8.913214260349555, 9.388240689483911, 12.589152322689426, 11.07...",
+          "output": "15.39730051314008",
+          "metadata_series_id": "synthetic_time_series_forecasting",
+          "metadata_example_index": 0,
+          "predict_adaptive_ensemble": "-3.163752668623545",
+          "predict_static_ensemble": "-3.207101975743606",
+          "predict_best_simple_agent_oracle": "-1.8285533466116155",
+          "metadata_adaptive_weights": "{\"last_value\": 0.17012899918014296, \"ma_2\": 0.18499900933251306, \"ma_3\": 0.19023794676618178, \"ma_5\": 0.2370187424421526, \"ma_10\": 0.21761530227900966}",
+          "predict_last_value": "-5.9069737363541055",
+          "predict_ma_2": "-1.5845471767520736",
+          "predict_ma_3": "-1.8285533466116155",
+          "predict_ma_5": "-2.9079221975212373",
+          "predict_ma_10": "-3.8075134214790003"
+        },
+        {
+          "input": "[-3.668094070889802, -5.353627347285015, -8.025533815974217, -8.013802268012148, -2.5097769248773862, -3.942462836620612, -4.526516806238938, -9.153969241834503, -2.9049649369702264, -1.81739551450727...",
+          "output": "-7.14929839652778",
+          "metadata_series_id": "synthetic_time_series_forecasting",
+          "metadata_example_index": 1,
+          "predict_adaptive_ensemble": "-10.557435808021168",
+          "predict_static_ensemble": "-10.566408558170997",
+          "predict_best_simple_agent_oracle": "-10.570507584462256",
+          "metadata_adaptive_weights": "{\"last_value\": 0.19455329160823828, \"ma_2\": 0.17245002014385893, \"ma_3\": 0.2567967208751133, \"ma_5\": 0.21743130693268575, \"ma_10\": 0.15876866044010374}",
+          "predict_last_value": "-10.20563421011664",
+          "predict_ma_2": "-9.878398549566878",
+          "predict_ma_3": "-10.570507584462256",
+          "predict_ma_5": "-10.787137086713443",
+          "predict_ma_10": "-11.390365359995766"
+        },
+        {
+          "input": "[4.52976398672917, 7.000815500312018, 4.25299395861331, 6.445150550226345, 7.385999058741586, 8.57513546762542, 9.392283785622018, 6.369132678713235, 6.0405779311997065, 11.7956338244914, 10.455006954...",
+          "output": "82.78240952000075",
+          "metadata_series_id": "synthetic_time_series_forecasting",
+          "metadata_example_index": 2,
+          "predict_adaptive_ensemble": "65.23826771720775",
+          "predict_static_ensemble": "65.16705567466988",
+          "predict_best_simple_agent_oracle": "65.88163338157112",
+          "metadata_adaptive_weights": "{\"last_value\": 0.17414450831833658, \"ma_2\": 0.23956893462848608, \"ma_3\": 0.22802599173751734, \"ma_5\": 0.19161629211770376, \"ma_10\": 0.1666442731979563}",
+          "predict_last_value": "66.5582316625352",
+          "predict_ma_2": "65.79364594454216",
+          "predict_ma_3": "65.88163338157112",
+          "predict_ma_5": "64.01464603077247",
+          "predict_ma_10": "63.58712135392843"
+        }
+      ]
+    }
+  ]
+}

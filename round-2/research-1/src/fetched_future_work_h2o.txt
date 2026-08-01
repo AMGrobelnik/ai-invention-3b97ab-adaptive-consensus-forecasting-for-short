@@ -1,0 +1,200 @@
+URL: https://h2o.ai/blog/2023/navigating-the-challenges-of-time-series-forecasting/
+Type: HTML
+Length: 26734 chars (truncated)
+
+--- Content ---
+
+Return to page X
+
+SEARCH 
+
+[ ](/)
+
+  * [SOLUTIONS](/solutions/use-case/)
+
+SOLUTIONS
+
+[ Financial Services ](/solutions/industry/financial-services/) [ Telecommunications ](/solutions/industry/telecommunications/) [ Public Sector ](/solutions/industry/public-sector/)
+
+[ US Federal ](/solutions/industry/government/) [ Use Cases ](/solutions/use-case/) [ Case Studies ](/case-studies/)
+
+CUSTOMER STORIES
+
+[](/case-studies/cba/)
+
+Commonwealth Bank of Australia reduced scam losses by 70% using real-time GenAI and predictive AI from H2O.ai.
+
+[LEARN MORE](/case-studies/cba/)
+
+[](/case-studies/att-call-center/)
+
+AT&T is transforming call center operations and cutting costs by 90% with H2O.ai’s GenAI.
+
+[LEARN MORE](/case-studies/att-call-center/)
+
+  * [PLATFORM](/platform/ai-cloud/)
+
+AI AGENTS & DIGITAL ASSISTANTS
+
+[ Enterprise AI Agent **h2oGPTe:** Enterprise GenAI with multi-model support, cost controls, and app integrations ](/platform/enterprise-h2ogpte/) [ Fine-Tune Your Agent **H2O LLM Studio:** No-code training and tuning for efficient, enterprise-ready LLMs and SLMs ](/platform/llm-studio/)
+
+  
+BUSINESS INSIGHTS & PREDICTIVE AI
+
+[ AutoML Platform **H2O Driverless AI:** Accelerate model development with automatic feature engineering and explainability ](/platform/ai-cloud/make/h2o-driverless-ai/) [ No-Code Deep Learning **H2O Hydrogen Torch:** Train image, text, and time-series models with prebuilt templates ](/platform/ai-cloud/make/hydrogen-torch/)
+
+###  FOR MODEL BUILDERS
+
+[ Openweight SLMs **H2O Danube3:** Lightweight, offline-capable small language models ](/platform/danube/)
+
+[ Openweight Vision-Language Models **H2OVL Mississippi:** OCR and Document AI with open multimodal models ](/platform/mississippi/)
+
+[ No-Code Fine-Tuning Studio **H2O LLM Studio:** Train custom LLMs and SLMs without code ](/platform/llm-studio/)
+
+###  FOR DATA SCIENTISTS
+
+[ AI-Powered Labeling **Label Genie:** Faster annotations with smart suggestions ](/platform/ai-cloud/make/h2o-label-genie/)
+
+[ Feature Engineering at Scale **H2O Feature Store:** Centralized and shareable feature repository ](/platform/ai-cloud/make/feature-store/)
+
+[ Open-Source ML Platform **H2O-3:** Distributed machine learning for Python, R, and Spark ](/platform/ai-cloud/make/h2o/)
+
+###  FOR ENTERPRISE DEVELOPERS
+
+[ Model Deployment & Monitoring **H2O MLOps:** Manage the full ML lifecycle from training to production ](/platform/ai-cloud/operate/h2o-mlops/)
+
+[ Ready-to-Use AI Apps **H2O GenAI App Store:** Prebuilt apps for industry-specific GenAI use cases ](https://genai.h2o.ai/appstore)
+
+[ Low-Code App Framework  **H2O Wave:** Build custom AI apps with Python and minimal code ](/platform/ai-cloud/make/h2o-wave/)
+
+  * [ABOUT](/platform/why-h2o/)
+
+COMPANY
+
+[ Why H2O ](/platform/why-h2o/) [ Our Team ](/company/team/) [ Careers ](/company/careers/)
+
+OUR VISION
+
+[ About Us ](/company/) [ AI4Conservation ](/company/ai-4-conservation/) [ AI4Good ](/company/ai-4-good/)
+
+PRESS
+
+[ News ](/company/press-media/?tagFilter=News) [ Press Releases ](/company/press-media/?tagFilter=Press%20Release) [ Awards ](/company/awards/)
+
+[ ](/university/)
+
+[ ](/university/)
+
+[Gain expertise through engaging courses and gain certifications to thrive on your AI journey.](/university)
+
+[ LEARN MORE ](/university/)
+
+View open roles at H2O.ai
+
+[ OPEN ROLES ](/company/careers/)
+
+[ ](/platform/gartner/)
+
+[H2O.ai named a Visionary in the 2026 Gartner® Magic Quadrant™ for AI Platforms for Data Science and Machine Learning](/platform/gartner)
+
+PARTNERS
+
+[ ](/partner-network/find-a-partner/dell/)
+
+[ ](/partner-network/find-a-partner/nvidia/)
+
+[ ](/partner-network/find-a-partner/vast/)
+
+[ All Partners ](/partner-network/find-a-partner/)
+
+  * [RESOURCES](/resources/)
+
+RESOURCES
+
+[ H2O University ](/university/) [ Wiki ](/wiki/) [ On-Demand Demos ](/demo-center/)
+
+[ Research Papers ](/resources/research-papers/) [ Blog ](/blog/) [ Security Bulletins ](/security/bulletins/)
+
+**Login to the support portal**
+
+Connect with our experts for tailored enterprise support.
+
+[ GET HELP ](https://support.h2o.ai/support/login)
+
+  * [AI 100](/ai-100/winners/2025/)
+
+[ ](/ai-100/nominate/)
+
+Submit a **2026** candidate nomination form!  
+
+
+[ ](/ai-100/winners/2025/)
+
+View all **2025** winners!  
+
+
+[ ](/ai-100/winners/2024/)
+
+View all **2024** winners!  
+  
+
+
+
+
+
+[ REQUEST LIVE DEMO ](/demo/)
+
+[ REQUEST LIVE DEMO ](/demo/)
+
+[ SEARCH ](/content/h2o/language-masters/en/search/)
+
+[ SIGN IN ](https://id.cloud.h2o.ai/app/UserHome)
+
+[ SIGN IN ](https://id.cloud.h2o.ai/app/UserHome)
+
+X
+
+[ BACK TO LIST ](/content/h2o/language-masters/en/blog/)
+
+Time Series
+
+# Navigating the challenges of time series forecasting
+
+Published: April 12, 2023 min read Written by:  Jon Farland 
+
+  * [ ](https://www.linkedin.com/sharing/share-offsite/?url=https://h2o.ai/blog/2023/navigating-the-challenges-of-time-series-forecasting/)
+  * [ ](https://x.com/intent/tweet?url=https://h2o.ai/blog/2023/navigating-the-challenges-of-time-series-forecasting/)
+  * [ ](https://www.facebook.com/sharer/sharer.php?u=https://h2o.ai/blog/2023/navigating-the-challenges-of-time-series-forecasting/)
+
+
+
+[Jon Farland](https://www.linkedin.com/in/jonfarland/) is a Senior Data Scientist and Director of Solutions Engineering for North America at H2O.ai. For the last decade, Jon has worked at the intersection of research, technology and energy sectors with a focus on developing large scale and real-time hierarchical forecasting systems. The machine learning models that drive these forecasting systems are used in production today across the globe. 
+
+[Max Mergenthaler Conseco](https://www.linkedin.com/in/mergenthaler/) is the CEO and Co-Founder of [Nixtla](https://www.nixtla.io/) , a time series research and development startup. He is also a seasoned entrepreneur with a proven track record as the founder of multiple technology startups. With a decade of experience in the ML industry, he has extensive expertise in building and leading international data teams. 
+
+Max has also made notable contributions to the data science field through his co-authorship of papers on forecasting algorithms in decision theory. In addition, he is a co-maintainer of several open source libraries in the Python ecosystem. Max’s passion lies in the intersection of business and technology. 
+
+Jon Farland: 
+
+We’ve been talking a lot about integrating our two technologies together for about six months now. We finally got to a good point where we kind of wanted to talk about that and also talk about generally, you know, some modern themes and forecasting that we’ve both seen. 
+
+## **Introduction to time series**
+
+Time series data is absolutely ubiquitous to all parts of our lives. Every business you can think of is probably going to be interested in forecasting into the future, and more importantly, doing so in an accurate and interpretable manner. A recent survey focused on the global energy industry reports that about [95% of data scientists believe that the most common modeling technique implemented is forecasting.](https://es.catapult.org.uk/report/data-science-skills-in-the-energy-sector-survey-results/)
+
+And that makes a lot of sense. Time series data can capture seasonality, trends, repeating business cycles and more, all in a single stream of data. These patterns and oscillations are visible in many time series; the red line in the following graphic represents the historically observed demand for electricity at a high-voltage substation while the colored lines are sets of predictions into the future from an ensemble of various forecasting models. 
+
+And this is just considering a single univariate time series. With the advent of smart sensors and in the IoT era, time series data is all around us. Even if the volume of data has exploded in recent years, it can still be very challenging to handle and treat appropriately. Like with most things, from a modeling perspective, data quality plays a huge role here and that is especially with time series. Past data of sufficient quality to facilitate modeling, there are several operational challenges to deploying forecasting models in production: 
+
+## **Real-world challenges of building forecasting systems:**
+
+  1. **Data Quality:** Intermittent data, sparsity, new time series, missing time stamps, gaps -> garbage in, garbage out principle still applies;
+  2. **Predictors themselves may need to be predicted as inputs to forecasting models:** If your modeling identifies a good set of predictors for your target variable, you will also need predictions of them as inputs to your production forecasting model;
+  3. **Data Latency:** How frequently fresh historical data can be made available to forecasting models can add additional time steps to the forecasting horizon, as well as limit the ability to capture any recency effect with autoregressive terms;
+  4. **Retraining Cadence and Model Monitoring:** Forecasters should think about how to trigger model retraining, whether it be on a set cadence such as weekly, due to a degradation in performance, or drift in the features.
+
+
+
+Thinking through these unique challenges to forecasting is critical before deploying your favorite ML algorithm to a production use case. In fact, how one thinks about these challenges should influence the model building process itself. If we know fresh historical records from the day before won’t be available until 8 AM this morning, for example, then we will likely need to account for that additional latency in our forecasting horizon. Even when we’ve arrived at a model or ensemble that we’re happy with from a performance and interpretability perspective, we still need to think about how often is best to retrain the model – should it be on a consistent basis (e.g., weekly) or should it be triggered by an alert that detected a significant change in predictive power? These are the real world challenges surrounding deploying forecasting models for any enterprise. 
+
+Thinking through the practica

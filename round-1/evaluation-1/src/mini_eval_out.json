@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "evaluation_name": "Simple Forecast Agents Evaluation",
+    "description": "Comprehensive evaluation of 3-point moving average vs last-value forecast across synthetic time series."
+  },
+  "metrics_agg": {
+    "lv_avg_rmse": 1.0182268092734175,
+    "lv_avg_mae": 0.815641635046531,
+    "ma3_avg_rmse": 1.1470462326775115,
+    "ma3_avg_mae": 0.9326041300103821,
+    "rmse_diff_ma3_minus_lv": 0.12881942340409402,
+    "mae_diff_ma3_minus_lv": 0.11696249496385114,
+    "total_series_evaluated": 75
+  },
+  "datasets": [
+    {
+      "dataset": "synthetic_time_series_benchmark",
+      "examples": [
+        {
+          "input": "Synthetic time series #1 of type 'random_walk', length 115, noise_std 0.860",
+          "output": "Last-value RMSE: 0.8719, MAE: 0.6896 | 3pt MA RMSE: 1.1005, MAE: 0.8684",
+          "metadata_series_id": "1",
+          "metadata_series_type": "random_walk",
+          "metadata_length": "115",
+          "predict_last_value": "RMSE=0.8719, MAE=0.6896",
+          "predict_moving_average": "RMSE=1.1005, MAE=0.8684",
+          "eval_lv_rmse": 0.8718519780675013,
+          "eval_lv_mae": 0.6896307584983774,
+          "eval_ma3_rmse": 1.1005331712706394,
+          "eval_ma3_mae": 0.8684264377069041
+        },
+        {
+          "input": "Synthetic time series #2 of type 'random_walk', length 161, noise_std 1.184",
+          "output": "Last-value RMSE: 1.2210, MAE: 0.9524 | 3pt MA RMSE: 1.5310, MAE: 1.2162",
+          "metadata_series_id": "2",
+          "metadata_series_type": "random_walk",
+          "metadata_length": "161",
+          "predict_last_value": "RMSE=1.2210, MAE=0.9524",
+          "predict_moving_average": "RMSE=1.5310, MAE=1.2162",
+          "eval_lv_rmse": 1.220990819355032,
+          "eval_lv_mae": 0.952441068980535,
+          "eval_ma3_rmse": 1.5310215619213563,
+          "eval_ma3_mae": 1.2162176861410772
+        },
+        {
+          "input": "Synthetic time series #3 of type 'random_walk', length 144, noise_std 0.229",
+          "output": "Last-value RMSE: 0.2329, MAE: 0.1835 | 3pt MA RMSE: 0.2764, MAE: 0.2239",
+          "metadata_series_id": "3",
+          "metadata_series_type": "random_walk",
+          "metadata_length": "144",
+          "predict_last_value": "RMSE=0.2329, MAE=0.1835",
+          "predict_moving_average": "RMSE=0.2764, MAE=0.2239",
+          "eval_lv_rmse": 0.2328588934643696,
+          "eval_lv_mae": 0.18348729001553657,
+          "eval_ma3_rmse": 0.27644371835611603,
+          "eval_ma3_mae": 0.22388857678754814
+        }
+      ]
+    }
+  ]
+}

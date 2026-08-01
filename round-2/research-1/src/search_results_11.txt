@@ -1,0 +1,39 @@
+Search: multi-agent system architecture dynamic model weighting
+Found: 9 results
+
+1. Multi-Agent Systems: Architecture, Applications & Real-World Impact
+   https://www.cognizant.com/us/en/ai-lab/blog/what-are-multi-agent-systems
+   A multi-agent system is a collection of autonomous agents that perceive their environment, make decisions, and interact with one another. Multi- ......
+
+2. AI Agent Architecture: Single vs Multi-Agent Systems
+   https://galileo.ai/blog/choosing-the-right-ai-agent-architecture-single-vs-multi-agent-systems
+   Multi-agent AI systems thrive in dynamic, unpredictable settings. Agents can learn from their environment and each other, adapting quickly as ......
+
+3. Multi-agent system
+   https://en.wikipedia.org/wiki/Multi-agent_system
+   A multi-agent system (MAS) or "self-organized system" is a computational system composed of multiple interacting intelligent agents. Multi-agent systems can ......
+
+4. Multi-agent systems of large language models as weight assigners
+   https://www.sciencedirect.com/science/article/pii/S1195103625000278
+   by MH Vahidnia · 2025 · Cited by 14 — This paper explores the feasibility of employing MAS and LLMs as substitutes for group expert-based weighting mechanisms in spatial MCDM by introducing the ......
+
+5. Choosing the Right Multi-Agent Architecture
+   https://www.langchain.com/blog/choosing-the-right-multi-agent-architecture
+   Four architectural patterns form the foundation of most multi-agent applications: subagents, skills, handoffs, and routers....
+
+6. Multi-Agent System Patterns: Architectures, Roles & Design Guide
+   https://medium.com/@mjgmario/multi-agent-system-patterns-a-unified-guide-to-designing-agentic-architectures-04bb31ab9c41
+   A detailed guide to multi-agent system patterns: control, execution, coordination, and interaction, plus agent roles and production-ready ......
+
+7. Multi-Agent Systems: From Classical Paradigms to Large Foundation ...
+   https://arxiv.org/html/2604.18133v1
+   MASs provide a natural framework for modeling complex interactions and coordination among multiple and performance...
+
+8. Multi-Agent Systems: Architecture, Patterns, and Production Design
+   https://www.comet.com/site/blog/multi-agent-systems/
+   A look into multi-agent systems architecture, design patterns, state management, and evaluation frameworks for production-ready AI agents....
+
+9. What are Multi-Agent Systems? | NVIDIA Glossary
+   https://www.nvidia.com/en-us/glossary/multi-agent-systems/
+   Multi-agent systems are a collection of specialized AI agents that work together to solve a complex problem. Also known as teams of agents....
+

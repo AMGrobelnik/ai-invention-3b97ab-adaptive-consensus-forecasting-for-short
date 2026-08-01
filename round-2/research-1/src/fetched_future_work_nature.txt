@@ -1,0 +1,127 @@
+URL: https://www.nature.com/articles/s41598-025-23352-w
+Type: HTML
+Length: 79795 chars (truncated)
+
+--- Content ---
+
+Skip to main content
+
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.
+
+Advertisement
+
+[ ](//pubads.g.doubleclick.net/gampad/jump?iu=/285/scientific_reports/article&sz=728x90&c=966384101&t=pos%3Dtop%26type%3Darticle%26artid%3Ds41598-025-23352-w%26doi%3D10.1038/s41598-025-23352-w%26subjmeta%3D166,531,639,705,988%26kwrd%3DMechanical+engineering,Statistics)
+
+[ ](/srep)
+
+  * [ View all journals ](https://www.nature.com/siteindex)
+  * [ Saved research ](/saved-research)
+  * Search
+  * [Log in](https://idp.nature.com/auth/personal/springernature?redirect_uri=https://www.nature.com/articles/s41598-025-23352-w)
+
+
+
+  * Content Explore content
+  * About the journal
+  * Publish with us
+
+
+  * [ Sign up for alerts ](https://journal-alerts.springernature.com/subscribe?journal_id=41598)
+  * [ RSS feed ](https://www.nature.com/srep.rss)
+
+
+
+  1. [nature](/)
+  2. [scientific reports](/srep)
+  3. article
+
+
+
+Adaptive demand forecasting framework with weighted ensemble of regression and machine learning models along life cycle variability 
+
+[ Download PDF ](/articles/s41598-025-23352-w.pdf)
+
+[ Download PDF ](/articles/s41598-025-23352-w.pdf)
+
+  * Article
+  * [Open access](https://www.springernature.com/gp/open-science/about/the-fundamentals-of-open-access-and-open-research)
+  * Published: 04 November 2025
+
+
+
+# Adaptive demand forecasting framework with weighted ensemble of regression and machine learning models along life cycle variability
+
+  * Islam M. Hammam1, 
+  * Amin K. El-Kharbotly1 &
+  * Yomna M. Sadek1
+
+
+
+[_Scientific Reports_](/srep) **volume 15**, Article number: 38482 (2025) Cite this article
+
+[ Save article ](/articles/s41598-025-23352-w/save-research?_csrf=LeDd3sOuWCc6F472v9CBe1uiqkHvoBDT)
+
+[ View saved research ](/saved-research)
+
+  * 7578 Accesses
+
+  * 4 Citations
+
+  * 1 Altmetric
+
+  * [Metrics details](/articles/s41598-025-23352-w/metrics)
+
+
+
+
+## Abstract
+
+Accurate demand forecasting is essential for informed decision-making in today’s dynamic business environment, where product demand often follows diverse and shifting patterns throughout increasingly shorter life cycles driven by continuous product innovation. This study aims to develop a forecasting framework capable of accurately predicting demand across varying patterns, with particular attention to the decline phase of the product life cycle. Traditional statistical forecasting methods, such as those in the ARIMA family, generally perform well with linear trends over short horizons, whereas machine learning techniques like XGBoost are better suited for capturing complex, nonlinear patterns over longer periods. This paper introduces an adaptive, hybrid forecasting framework that integrates ARIMA-based regression models with XGBoost using a weighted ensemble strategy. Initially, the framework tests linear models; if diagnostic analysis indicates nonlinearity, it incorporates XGBoost to address these complexities. To optimize the ensemble model performance, a grid search algorithm adjusts the ensemble weights by minimizing the root mean square error (RMSE), enabling the framework to dynamically leverage the strengths of both approaches. The proposed method was validated on five datasets representing different phases of the product life cycle. Results demonstrate that the proposed framework achieved MAPE below 13% on most datasets, with up to 80% improvement over ARIMA models in cases involving high variability demand patterns. The results show that the ensemble model enhances both flexibility and accuracy, especially for demand patterns that combine linear and nonlinear components. The framework benefits from the explainability and time-series capabilities of ARIMA while utilizing XGBoost’s power to model nonlinear relationships. This research underscores the practical advantages of hybrid modeling in improving demand forecasting and operational planning across various industry sectors.
+
+### Similar content being viewed by others
+
+###  [Enhancing wind and solar energy forecasting through time-series feature engineering and ensemble machine learning ](https://www.nature.com/articles/s41598-026-49373-7?fromPaywallRec=false)
+
+Article Open access 19 May 2026
+
+###  [Nowcasting the next hour of residential load using boosting ensemble machines ](https://www.nature.com/articles/s41598-025-91767-6?fromPaywallRec=false)
+
+Article Open access 28 February 2025
+
+###  [Forecasting tomato production in major Asian producers: a comparative study of ARIMA, exponential smoothing, score-driven models, and XGBoost ](https://www.nature.com/articles/s41598-026-46110-y?fromPaywallRec=false)
+
+Article Open access 06 April 2026
+
+### Subjects
+
+  * [Mechanical engineering](/subjects/mechanical-engineering)
+  * [Statistics](/subjects/statistics)
+
+
+
+## Introduction
+
+Demand forecasting is the process of accurately estimating the demand for a product by considering various independent input variables and their relationship with the demand. It is the cornerstone of supply chain management and prediction of product life cycle. Many factors that affect the demand are random, uncertain, fuzzy, and have a nonlinear relation with the demand. This makes it challenging to establish precise mathematical models[1](/articles/s41598-025-23352-w#ref-CR1 "Seyedan, M. & Mafakheri, F. Predictive big data analytics for supply chain demand forecasting: Methods, applications, and research opportunities. J Big Data 
+                  https://doi.org/10.1186/s40537-020-00329-2
+                  
+                 \(2020\)."). For decades, time series forecasting has been studied across different fields such as statistics, econometrics, mathematics, engineering, etc. Despite their good results in forecasting, novel statistical methods (like ARIMA family) are limited to the scope of linear and near linear assumptions[2](/articles/s41598-025-23352-w#ref-CR2 "Bertolini, M., Mezzogori, D., Neroni, M. and Zammori, F. Machine learning for industrial applications: A comprehensive literature review, Aug. 01, \(2021\), Elsevier Ltd. 
+                  https://doi.org/10.1016/j.eswa.2021.114820
+                  
+                ."). Artificial intelligence can develop algorithms that can improve performance by experience. Machine learning as a subfield of artificial intelligence can make decisions, predictions and forecasting based on historical data without the limitations of linear assumptions[3](/articles/s41598-025-23352-w#ref-CR3 "Fatima, and Rahimi, A. A review of time-series forecasting algorithms for industrial manufacturing systems, Jun. 01, \(2024\), Multidisciplinary Digital Publishing Institute \(MDPI\). 
+                  https://doi.org/10.3390/machines12060380
+                  
+                ."). Machine learning does not need to be programmed explicitly for a certain task[4](/articles/s41598-025-23352-w#ref-CR4 "Pham, X. V., Maag, A., Senthilananthan, S. and Bhuiyan, M. Predictive analysis of the supply chain management using machine learning approaches: Review and taxonomy, In CITISIA 2020 - IEEE Conference on Innovative Technologies in Intelligent Systems and Industrial Applications, Proceedings, Institute of Electrical and Electronics Engineers Inc, \(Nov. 2020\). 
+                  https://doi.org/10.1109/CITISIA50690.2020.9371842
+                  
+                ."). Instead, it provides an effective solution where traditional approaches may fall short, allowing prediction or decision-making based solely on data-driven information.
+
+Research on forecasting methods has been conducted to utilize both regression models and machine learning algorithms, comparing their performance with common benchmark models such as Autoregression Integrated Moving Average (ARIMA). For instance, Villegas et al.[5](/articles/s41598-025-23352-w#ref-CR5 "Villegas, M. A., Pedregal, D. J. & Trapero, J. R. A support vector machine for model selection in demand forecasting applications. Comput Ind Eng 121, 1–7. 
+                  https://doi.org/10.1016/j.cie.2018.04.042
+                  
+                 \(2018\).") employed Support Vector Machine (SVM) to choose the most suitable prediction model from several predictive models for scenarios that involve unstable demand in a short period. Ji et al.[6](/articles/s41598-025-23352-w#ref-CR6 "Ji, S., Wang, X., Zhao, W. & Guo, D. An application of a three-stage XGboost-based model to sales forecasting of a cross-border e-commerce enterprise. Math Probl. Eng. 
+                  https://doi.org/10.1155/2019/8503252
+                  
+                 \(2019\).") introduced a three-stage hybrid forecasting method based on Clustering, Extreme Gradient Boosting (XGBoost), and ARIMA which was tested against multi-featured e-commerce datasets along with other models showing exceptional performance compared to traditional and machine learning methodologies. Pin Li and Jin-Suo Zhang[7](/articles/s41598-025-23352-w#ref-CR7 "Li, P. & Zhang, J. S. A new hybrid method for china’s energy supply security forecasting based on ARIMA and xgboost. Energies 
+                  https://doi.org/10.3390/en11071687
+                  
+                 \(2018\).") developed a hybrid model that combines ARIMA with XGBoost to forecast China’s energy supply security. They compared the accuracy of their ARIMA-XGBoost hybrid model against an ARIMA-only approach based on mean absolute percentage error (MAPE) results, which were lower than 4.5%. As a result, they concluded that the hybrid model was more precise and closer to actual outcomes. Yan Wang and Yuankai Guo[8](/articles/s41598-025-23352-w#ref-CR8 "Wang, Y. and Guo, Y. Forecasting method of stock market volatility in time series data based on mixed model of ARIMA and XGBoost

@@ -1,0 +1,42 @@
+URL: https://eventos-spm.pt/event/4/contributions/182/contribution.pdf
+Type: PDF
+Length: 2272 chars
+
+--- Content ---
+
+Data-Driven Innovation in the Industry (DII26)
+Contribution ID: 21
+Type: Short Paper (Presentation and Publication)
+A Meta-Learning-Based Dynamic Ensemble
+Framework for Time-Series Forecasting under
+Expanding Window Evaluation
+Thursday 4 June 2026 09:40 (20 minutes)
+Accurate time-series forecasting remains challenging due to changing data patterns and model instability.
+This paper introduces a lightweight meta-learning ensemble framework that dynamically combines statistical
+and machine learning models under an expanding-window setting. At each step, models are ranked based on
+their Mean Absolute Error (MAE), and adaptive weights are assigned using a simple yet effective rank-based
+strategy with temporal smoothing.
+The proposed approach continuously learns which models to trust as new data arrive, producing forecasts that
+are both stable and responsive to change. Experimental results show that the ensemble consistently matches
+the performance of the best individual model while reducing variability over time. The framework offers a
+practical and interpretable solution for adaptive forecasting without relying on complex architectures.
+Participation mode
+In person
+Participation conditions
+I need an abstract approved and may submit a paper after the event dates
+References (between 3 to 5)
+1) Lopez, E., Etxebarria-Elezgarai, J., Amigo, J. M., & Seifert, A. (2023). The importance of choosing a proper val-
+idation strategy in predictive models: A tutorial with real examples. Analytica Chimica Acta, Article 341532.
+2) Naser, M., & Alavi, A. H. (2023). Error metrics and performance fitness indicators for artificial intelligence
+and machine learning in engineering and sciences. Architecture, Structures and Construction, 3(4), 499–517.
+3) Hyndman, R. J., & Athanasopoulos, G. (2018). Forecasting: principles and practice. OTexts.
+4) Claeskens, G., & Hjort, N. L. (2008). Model selection and model averaging. Cambridge books.
+Author:
+BUKHARI, Syed Muhammad Zeeshan (University of Aveiro)
+Co-author:
+ROCHA, Eugénio (University of Aveiro, Portugal)
+Presenter:
+BUKHARI, Syed Muhammad Zeeshan (University of Aveiro)
+Session Classification: Products and solutions for Logistics
+Track Classification: Special Tracks: TC01 –Products and solutions for Logistics
+

@@ -1,0 +1,42 @@
+{
+  "datasets": [
+    {
+      "dataset": "synthetic_time_series_forecasting",
+      "examples": [
+        {
+          "input": "[0.0093804222500199]",
+          "output": "0.8901476573549203",
+          "predict_last_value": "0.0093804222500199",
+          "predict_ma_2": "0.0093804222500199",
+          "predict_ma_3": "0.0093804222500199",
+          "predict_ma_5": "0.0093804222500199",
+          "predict_ma_10": "0.0093804222500199",
+          "metadata_series_id": "synthetic_series_1",
+          "metadata_time_index": 1
+        },
+        {
+          "input": "[0.0093804222500199, 0.8901476573549203]",
+          "output": "1.7358652574380335",
+          "predict_last_value": "0.8901476573549203",
+          "predict_ma_2": "0.4497640398024701",
+          "predict_ma_3": "0.4497640398024701",
+          "predict_ma_5": "0.4497640398024701",
+          "predict_ma_10": "0.4497640398024701",
+          "metadata_series_id": "synthetic_series_1",
+          "metadata_time_index": 2
+        },
+        {
+          "input": "[0.0093804222500199, 0.8901476573549203, 1.7358652574380335]",
+          "output": "2.281446516078872",
+          "predict_last_value": "1.7358652574380335",
+          "predict_ma_2": "1.3130064573964768",
+          "predict_ma_3": "0.8784644456809912",
+          "predict_ma_5": "0.8784644456809912",
+          "predict_ma_10": "0.8784644456809912",
+          "metadata_series_id": "synthetic_series_1",
+          "metadata_time_index": 3
+        }
+      ]
+    }
+  ]
+}
