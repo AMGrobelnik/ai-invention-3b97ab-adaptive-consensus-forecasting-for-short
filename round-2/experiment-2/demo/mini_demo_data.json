@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "method_name": "Adaptive Multi-Agent Ensemble Experiment Demo",
+    "description": "A minimal demo dataset for evaluating a cooperative multi-agent ensemble.",
+    "parameters": {
+      "alpha_ema": 0.2
+    },
+    "aggregate_statistics": {}
+  },
+  "datasets": [
+    {
+      "dataset": "synthetic_short_series_demo",
+      "examples": [
+        {
+          "input": "[1.0, 2.0, 3.0, 4.0]",
+          "output": "5.0"
+        },
+        {
+          "input": "[2.0, 3.0, 4.0, 5.0]",
+          "output": "6.0"
+        },
+        {
+          "input": "[3.0, 4.0, 5.0, 6.0]",
+          "output": "7.0"
+        }
+      ]
+    }
+  ]
+}
